@@ -1,0 +1,19 @@
+# Publicación en Netlify. Este archivo manda sobre lo configurado en la web de Netlify.
+# Solo se publican los archivos de la app (carpeta "publico", armada al publicar):
+# así no quedan a la vista de internet las notas del proyecto (CLAUDE.md, README),
+# las herramientas ni el SQL.
+[build]
+  command = "mkdir -p publico && cp -r index.html sw.js manifest.webmanifest css js iconos publico/"
+  publish = "publico"
+
+# El service worker y la página siempre se revisan contra el servidor,
+# para que cada versión publicada llegue al abrir la app.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"

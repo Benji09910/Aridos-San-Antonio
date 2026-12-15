@@ -1178,6 +1178,45 @@
     mostrarToast(e.reason?.message || "Ocurrió un error. Intenta de nuevo.");
   });
 
+  // ---------- App instalable ----------
+
+  // El service worker solo funciona en la página publicada (https) o en localhost.
+  if ("serviceWorker" in navigator && location.protocol !== "file:") {
+    navigator.serviceWorker.register("sw.js").catch(console.error);
+  }
+
+  // Android / computador: botón «Instalar app» cuando el navegador lo permite.
+  let pedidoInstalar = null;
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    pedidoInstalar = e;
+    $("#instalar-app").hidden = false;
+  });
+  $("#instalar-app").addEventListener("click", async () => {
+    if (!pedidoInstalar) return;
+    pedidoInstalar.prompt();
+    await pedidoInstalar.userChoice;
+    pedidoInstalar = null;
+    $("#instalar-app").hidden = true;
+  });
+  window.addEventListener("appinstalled", () => {
+    $("#instalar-app").hidden = true;
+    mostrarToast("App instalada. Búscala en la pantalla de inicio.");
+  });
+
+  // Al volver a la app después de un rato: se actualizan los datos (en el
+  // celular la conexión en tiempo real se corta en segundo plano), y si pasó
+  // más de una hora se recarga para tomar la última versión publicada.
+  let ocultaDesde = 0;
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) { ocultaDesde = Date.now(); return; }
+    if (!ocultaDesde || !estado.productos.length) return;
+    const fuera = Date.now() - ocultaDesde;
+    ocultaDesde = 0;
+    if (fuera > 60 * 60 * 1000 && !document.querySelector("dialog[open]")) return location.reload();
+    if (fuera > 30 * 1000) alCambiarEnOtroEquipo().catch(console.error);
+  });
+
   // ---------- Acceso con la clave de la empresa ----------
 
   function pedirClave() {

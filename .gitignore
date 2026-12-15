@@ -8,3 +8,6 @@ desktop.ini
 
 # Excel originales y respaldos (pueden tener datos internos)
 *.xlsx
+
+# Carpeta que arma Netlify al publicar
+publico/
