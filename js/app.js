@@ -779,7 +779,7 @@
     }
   }
 
-  const LOGO_DOC = `<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0f2c52"/><path d="M5 23.5 13 11l4.6 6.6 2.6-3.4 6.8 9.3Z" fill="#7fd3fb"/></svg>`;
+  const LOGO_DOC = `<svg aria-hidden="true"><use href="#emblema"/></svg>`;
 
   function mostrarCotizacion(c) {
     estado.cotizacionAbierta = c;
@@ -795,6 +795,7 @@
           ${LOGO_DOC}
           <div>
             <p class="doc__empresa">${escapar(e.nombre)}</p>
+            <p class="doc__lema">Patio de la construcción</p>
             ${datosEmpresa ? `<p class="doc__datos">${datosEmpresa}</p>` : ""}
           </div>
         </div>
