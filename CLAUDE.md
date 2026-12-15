@@ -28,9 +28,14 @@ Una página web (o PWA) que los trabajadores abran desde los computadores y celu
 2. Registro de ingresos y ventas con conteo de stock.
 3. Costos de compra, precios de competencia y margen por producto.
 
-## Pendiente / necesario para partir
-- Supabase (proyecto `gkksinfbxurikjexyjzi`, URL y publishable key ya en `js/config.js`): Benji debe correr `supabase/esquema.sql` en el SQL Editor, crear el usuario de la empresa (Authentication → Users → Add user, correo `equipo@aridossanantonio.cl`, contraseña = clave de la empresa, «Auto Confirm») y **desactivar los registros nuevos** (Authentication → Sign In / Providers → «Allow new users to sign up» apagado). Sin eso último, cualquiera con la publishable key podría crearse una cuenta y pasar el RLS.
-- Crear repositorio privado en GitHub y conectarlo a Netlify; luego PWA (manifest + service worker).
+## Publicación (operativa desde 15-12-2026)
+- Página: https://aridos-san-antonio.netlify.app (Netlify, sin build, publish directory `.`; la protección «Team/Private» de Netlify se quitó: la protección real es la clave).
+- Código: repositorio privado https://github.com/Benji09910/Aridos-San-Antonio (rama `main`). **Cada `git push` a main se publica solo** en 1–2 min. Commits con autor `Benji <Benji09910@users.noreply.github.com>` (config local del repo).
+- Supabase: proyecto `gkksinfbxurikjexyjzi`; `supabase/esquema.sql` ya corrido, usuario de la empresa creado (`equipo@aridossanantonio.cl`), registros nuevos desactivados (verificado: `disable_signup: true`, anon recibe 42501). La clave de la empresa la sabe la familia; no está en el repo.
+- Probado en producción (15-12-2026): venta → stock baja, anulación → vuelve, tiempo real entre pestañas, cotización, conteo de stock, historial y datos de exportación. Las pruebas se borraron, pero las secuencias quedaron en 1: la primera venta real será V-0002 y la cotización C-0002 (se reinician con `alter sequence ventas_numero_seq restart; alter sequence cotizaciones_numero_seq restart;`).
+
+## Pendiente
+- PWA (manifest + service worker que se actualice solo) para instalar en los celulares.
 - Completar RUT, dirección y teléfono de la empresa en `js/config.js`.
 
 ## Estado actual (15-12-2026)
