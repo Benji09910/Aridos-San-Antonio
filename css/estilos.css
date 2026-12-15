@@ -548,7 +548,7 @@ mark { color: inherit; background: var(--marca); border-radius: 3px; padding: 0 
 
 .boton-carrito {
   position: fixed;
-  right: max(24px, env(safe-area-inset-right));
+  left: max(24px, env(safe-area-inset-left));   /* izquierda: a la derecha Netlify pone su aviso */
   bottom: max(24px, env(safe-area-inset-bottom));
   z-index: 30;
   display: flex;
@@ -594,7 +594,7 @@ mark { color: inherit; background: var(--marca); border-radius: 3px; padding: 0 
 }
 
 @media (max-width: 719px) {
-  .boton-carrito { right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); height: 56px; padding: 0 20px 0 16px; }
+  .boton-carrito { left: 16px; bottom: max(16px, env(safe-area-inset-bottom)); height: 56px; padding: 0 20px 0 16px; }
 }
 
 /* ---------- Diálogos ---------- */
@@ -631,11 +631,11 @@ dialog::backdrop { background: rgb(5 18 38 / 0.45); animation: aparecer 0.2s eas
 @media (min-width: 720px) {
   dialog.esquina {
     position: fixed;
-    inset: auto 24px 98px auto;
+    inset: auto auto 98px 24px;
     margin: 0;
     width: 420px;
     max-height: min(680px, calc(100dvh - 130px));
-    transform-origin: bottom right;
+    transform-origin: bottom left;
   }
   dialog.esquina[open] { animation: desplegar 0.26s var(--curva); }
   dialog.esquina::backdrop { background: rgb(5 18 38 / 0.22); }

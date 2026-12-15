@@ -60,7 +60,7 @@ Una página web (o PWA) que los trabajadores abran desde los computadores y celu
   - productos como tarjetas (3 columnas en escritorio, 1 en celular) con nombre, detalle, etiqueta de marca, código y stock; «Sin precio» si precio = 0;
   - se pintan 60 tarjetas y un botón «Mostrar más» (rendimiento con 800+ productos);
   - categorías: una sola fila deslizable en todos los tamaños, con flechas, rueda y arrastre;
-  - carrito: botón flotante en la esquina inferior derecha que despliega un `<dialog class="esquina">`;
+  - carrito: botón flotante en la esquina inferior IZQUIERDA (a la derecha Netlify inyecta su aviso «Powered by Netlify», iframe `nl-badge-frame`) que despliega un `<dialog class="esquina">`;
   - edición manual: ficha → Editar, «+» del encabezado para crear, y eliminar con doble toque.
 - `js/datos.js` es la única capa de datos y usa **Supabase** (supabase-js v2 desde jsDelivr, sin build). Solo el carrito queda en localStorage de cada equipo.
   - Tablas (`supabase/esquema.sql`, se puede volver a correr): `productos`, `ventas` + `venta_items`, `cotizaciones` (items en jsonb). Números V-0001 / C-0001 con secuencias en la BD.

@@ -32,7 +32,7 @@ powershell -ExecutionPolicy Bypass -File .claude\servidor.ps1
 1. **Buscar:** escribe parte del nombre, la medida, la marca o el código; no importan las tildes. `/` lleva al buscador y `Esc` lo borra. Se muestran 60 resultados y abajo está **Mostrar más**.
 2. **Categorías:** una fila deslizable (son 34). Se mueve con las flechas de los lados, con el dedo, con la rueda del mouse o arrastrando.
 3. **Agregar:** cada producto es una tarjeta con nombre, medida, marca, código y stock. **Agregar** suma una unidad (medio m³ en los áridos). Al tocar la tarjeta se abre la ficha.
-4. **Carrito:** el botón de la esquina inferior derecha. Ahí se ajustan cantidades (se aceptan decimales) y se anota el cliente.
+4. **Carrito:** el botón de la esquina inferior izquierda (a la derecha Netlify muestra su aviso). Ahí se ajustan cantidades (se aceptan decimales) y se anota el cliente.
 5. **Cotizar:** crea una cotización numerada (C-0001…) que se puede **imprimir o guardar como PDF**, **copiar para WhatsApp** o **registrar como venta**.
 6. **Vender:** muestra un resumen, avisa si algo supera el stock y, al confirmar, lo descuenta. Justo después aparece **Deshacer**.
 7. **Historial:** toca una venta o cotización para ver qué se vendió o cotizó (productos, cantidades, precios, total, cliente y fecha). Desde ese detalle se anula una venta (el stock vuelve), se carga al carrito o se abre la cotización para imprimirla o venderla.
