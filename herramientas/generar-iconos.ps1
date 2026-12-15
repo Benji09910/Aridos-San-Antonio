@@ -1,6 +1,6 @@
 ﻿# Genera los íconos PNG de la app (Android, iPhone y pestaña) en la carpeta iconos/.
 # Dibuja el emblema de la empresa (el mismo del símbolo #emblema de index.html y de
-# iconos/favicon.svg): "A" amarilla con un cargador frontal, sobre el azul de la empresa.
+# iconos/favicon-v2.svg): "A" amarilla con un cargador frontal, sobre el azul de la empresa.
 # Uso (desde la carpeta del proyecto):
 #   powershell -ExecutionPolicy Bypass -File herramientas\generar-iconos.ps1
 param([string]$Salida = (Join-Path $PSScriptRoot "..\iconos"))
@@ -74,8 +74,8 @@ function Nuevo-Icono([int]$tam, [string]$archivo, [bool]$redondeado, [double]$es
 }
 
 "Íconos en $Salida"
-Nuevo-Icono 192 "icono-192.png" $true 0.8
-Nuevo-Icono 512 "icono-512.png" $true 0.8
-Nuevo-Icono 512 "icono-maskable-512.png" $false 0.6   # Android recorta en círculo o gota
-Nuevo-Icono 180 "apple-touch-icon.png" $false 0.72    # iPhone redondea las esquinas solo
-Nuevo-Icono 32 "favicon-32.png" $true 0.86
+Nuevo-Icono 192 "icono-192-v2.png" $true 0.8
+Nuevo-Icono 512 "icono-512-v2.png" $true 0.8
+Nuevo-Icono 512 "icono-maskable-512-v2.png" $false 0.6   # Android recorta en círculo o gota
+Nuevo-Icono 180 "apple-touch-icon-v2.png" $false 0.72    # iPhone redondea las esquinas solo
+Nuevo-Icono 32 "favicon-32-v2.png" $true 0.86

@@ -5,7 +5,7 @@
 // reinstalar nada). La copia guardada solo se usa si no hay conexión.
 // Los datos (Supabase) nunca pasan por aquí: siempre van directo a la base.
 
-const CACHE = "aridos-v1";
+const CACHE = "aridos-v2";
 const PRECARGA = [
   "./",
   "index.html",
@@ -16,9 +16,9 @@ const PRECARGA = [
   "js/datos.js",
   "js/app.js",
   "manifest.webmanifest",
-  "iconos/icono-192.png",
-  "iconos/icono-512.png",
-  "iconos/favicon-32.png",
+  "iconos/icono-192-v2.png",
+  "iconos/icono-512-v2.png",
+  "iconos/favicon-32-v2.png",
 ];
 // Librerías externas que también conviene tener guardadas.
 const EXTERNOS = ["https://cdn.jsdelivr.net/", "https://cdn.sheetjs.com/"];
