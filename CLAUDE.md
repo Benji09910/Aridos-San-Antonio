@@ -34,9 +34,15 @@ Una página web (o PWA) que los trabajadores abran desde los computadores y celu
 - Supabase: proyecto `gkksinfbxurikjexyjzi`; `supabase/esquema.sql` ya corrido, usuario de la empresa creado (`equipo@aridossanantonio.cl`), registros nuevos desactivados (verificado: `disable_signup: true`, anon recibe 42501). La clave de la empresa la sabe la familia; no está en el repo.
 - Probado en producción (15-12-2026): venta → stock baja, anulación → vuelve, tiempo real entre pestañas, cotización, conteo de stock, historial y datos de exportación. Las pruebas se borraron, pero las secuencias quedaron en 1: la primera venta real será V-0002 y la cotización C-0002 (se reinician con `alter sequence ventas_numero_seq restart; alter sequence cotizaciones_numero_seq restart;`).
 
+- **App instalable (PWA, 15-12-2026):** `manifest.webmanifest` (standalone, azul `#0b1f3a`), íconos en `iconos/` generados con `herramientas/generar-iconos.ps1` (192, 512, maskable 512, apple-touch 180, favicon 32), metas de iPhone en `index.html`.
+  - `sw.js`: «primero la red» para archivos propios y CDN (jsDelivr, SheetJS); la caché (`aridos-v1`) solo se usa sin conexión. Supabase no pasa por el SW. Por eso no hay que subir versión del caché en cada cambio: cada publicación llega al abrir la app.
+  - `app.js`: botón «Instalar app» (evento `beforeinstallprompt`, Android/computador); al volver a la app tras >30 s se recargan los datos (el tiempo real se corta en segundo plano) y tras >1 h se recarga la página si no hay diálogo abierto.
+  - `netlify.toml` publica solo `index.html, sw.js, manifest.webmanifest, css, js, iconos` (copiados a `publico/`): CLAUDE.md, README, herramientas y SQL ya no quedan públicos (verificado: /CLAUDE.md → 404).
+  - Verificado en localhost (SW activo, caché, manifest e íconos). En el navegador integrado de Claude el SW no se registra en el sitio publicado («unknown error when fetching the script», aunque sw.js responde 200); falta confirmar en un celular real.
+
 ## Pendiente
-- PWA (manifest + service worker que se actualice solo) para instalar en los celulares.
-- Completar RUT, dirección y teléfono de la empresa en `js/config.js`.
+- Confirmar la instalación en un Android y un iPhone reales.
+- Completar RUT, dirección y teléfono de la empresa en `js/config.js` (Benji lo dejó para el final).
 
 ## Estado actual (15-12-2026)
 - HTML/CSS/JS sin build ni dependencias. Se abre con doble clic; servidor local opcional en `.claude/servidor.ps1` (puerto 8080). En este equipo no hay Python ni Node.

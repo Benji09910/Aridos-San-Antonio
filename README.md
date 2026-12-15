@@ -5,6 +5,14 @@ Catálogo con búsqueda, carrito para cotizar o vender, edición manual de produ
 ## Cómo abrirlo
 Doble clic en `index.html` (necesita internet). La primera vez en cada equipo pide la **clave de la empresa**; después queda guardada. Para salir en un equipo: Historial → **Salir en este equipo**.
 
+## Instalar como app en el celular
+Dirección: **https://aridos-san-antonio.netlify.app**
+- **Android (Chrome):** abrir la dirección y tocar **Instalar app** arriba, o menú ⋮ → **Instalar aplicación** / **Agregar a la pantalla de inicio**.
+- **iPhone (Safari):** abrir la dirección → botón Compartir → **Agregar a inicio**.
+- **Computador (Chrome o Edge):** botón **Instalar app** del encabezado, o el ícono de instalar en la barra de direcciones.
+
+Queda con su ícono, abre a pantalla completa y se actualiza sola: cada cambio publicado llega al abrirla.
+
 ## Configurar Supabase (una sola vez)
 1. Supabase → **SQL Editor** → New query → pegar todo [`supabase/esquema.sql`](supabase/esquema.sql) → **Run**.
 2. **Authentication → Users → Add user → Create new user**: correo `equipo@aridossanantonio.cl`, contraseña = la clave de la empresa, marcar **Auto Confirm User**.
@@ -80,4 +88,4 @@ Cada producto puede tener una referencia de una tienda grande: tienda, producto,
 1. Revisar precios y completar marcas.
 2. Completar el RUT, la dirección y el teléfono en `js/config.js`.
 3. Revisar las referencias «otro formato» (sobre todo tornillos) y actualizar precios de competencia cada cierto tiempo. Quedan 127 sin referencia, la mayoría fittings de plansa y repuestos que las tiendas grandes no venden.
-4. Publicar la página (GitHub + Netlify) e instalarla como app en los celulares.
+4. Probar la instalación en un Android y un iPhone.
