@@ -1,0 +1,10 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuración local de Claude Code (permisos de este equipo)
+.claude/settings.local.json
+
+# Excel originales y respaldos (pueden tener datos internos)
+*.xlsx

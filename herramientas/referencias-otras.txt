@@ -1,0 +1,288 @@
+# Referencias de Easy y Construmart (tienda Llo-Lleo) para productos sin referencia en Sodimac.
+# Buscadas el 2026-12-15 y revisadas a mano. Mismo formato que referencias-sodimac.txt,
+# pero con el enlace completo: CODIGO|unidades_pack|precio_tienda|enlace|nombre|nota opcional
+HM-013|1|8290|https://www.construmart.cl/serrucho-carpintero-mango-de-goma-22-233279|Serrucho Carpintero Mango De Goma 22"|
+HM-021|1|3990|https://www.construmart.cl/limpiapies-comfort-38-x-58-cm-gris-239522|Limpiapies Comfort 38 x 58 cm Gris|
+CL-006|1|3080|https://www.construmart.cl/alambre-recocido-18-1-kg-negro-inchal-13099|Alambre Recocido #18 1 kg Negro Inchalam|
+FG-004|1|1390|https://www.construmart.cl/cinta-embalaje-48-mm-40-m-cafe-15062|Cinta Embalaje 48 mm 40 m Café|
+FG-005|1|1990|https://www.construmart.cl/esponja-profesional-19-x-14-cm-114154|Esponja Profesional 19 x 14 cm|
+FG-011|1|2400|https://www.construmart.cl/tiza-botella-roja-8-oz-45418|Tiza Botella Roja 8 oz|
+PM-003|10|13990|https://www.construmart.cl/malla-sombra-estandar-80-21-x-10-m-v-186934|Malla Sombra Estándar 80% 2,1 x 10 m Verde Blanco|
+GB-001|1|47590|https://www.construmart.cl/receptaculo-acero-esmaltado-70-x-70-217512|Receptáculo Acero Esmaltado 70 x 70 cm|
+GB-003|1|59990|https://www.construmart.cl/mueble-base-lavaplatos-100-x-48-x-81-cm-2-puertas-blanco-brillante-sin-cubierta-211823|Mueble Base Lavaplatos 100 x 48 x 81 cm 2 Puertas Blanco Brillante Sin Cubierta|
+MO-001|1|13890|https://www.construmart.cl/juego-marco-de-puerta-pino-radiata-f-221157|Juego Marco Puerta Pino Radiata Finger 30 x 90 mm 5,4 m|
+MO-003|1|2380|https://www.construmart.cl/cubrejunta-pino-finger-rodon-9-x-30-mm-3-m-221155|Cubrejunta Pino Finger Rodon 9 x 30 mm 3 m|
+MO-007|1|3790|https://www.construmart.cl/cornisa-pino-finger-13-x-43-mm-3-m-221149|Cornisa Pino Finger 13 x 43 mm 3 m|
+MT-007|1|9890|https://www.construmart.cl/tablero-osb-cierre-perimetral-8-x-12-213168|Tablero OSB Cierre Perimetral 8 x 1220 x 2440 mm|
+MT-009|1|11130|https://www.construmart.cl/tablero-olb-cierre-perimetral-8-x-12-187602|Tablero OLB Cierre Perimetral 8 x 1220 x 2440 mm|
+MT-022|1|5190|https://www.construmart.cl/polin-pino-impregnado-3-a-4-244-m-15761|Polin Pino Impregnado 3" a 4" x 2,44 m|
+CE-002|1|29990|https://www.construmart.cl/cerradura-de-sobreponer-corredera-an-216095|Cerradura De Sobreponer Corredera Antimicrobiana 1003 Negra|
+CE-003|1|29990|https://www.construmart.cl/cerradura-de-sobreponer-antimicrobia-201204|Cerradura De Sobreponer Antimicrobiana Con Caja 1002 Negra|
+CE-004|1|24290|https://www.construmart.cl/cerradura-de-sobreponer-bandera-reja-69139|Cerradura De Sobreponer Bandera Reja Con Caja Negra Brillante|
+DL-001|1|12990|https://www.construmart.cl/disco-diamantado-segmentado-piedra-4-234326|Disco Diamantado Segmentado Piedra 4 1/2"|
+BR-001|1|2790|https://www.construmart.cl/catalog/product/view/id/37101/s/broca-sds-plus-concreto-10-mm-256489/category/2/|Broca Sds Plus Concreto 10 mm|
+EF-001|1|177390|https://www.construmart.cl/estanque-tricapa-antibacterial-1400-234965|Estanque Tricapa Antibacterial 1400 L|
+EF-002|1|342750|https://www.construmart.cl/fosa-septica-horizontal-tricapa-2400-239517|Fosa Séptica Horizontal Tricapa 2400 L|
+EF-003|1|194050|https://www.construmart.cl/fosa-septica-horizontal-tricapa-1200-234964|Fosa Séptica Horizontal Tricapa 1200 L|Es de 1.200 L y la nuestra de 1.500 L; revisar nuestro precio (es mayor que el de la de 2.500 L)
+EF-007|1|18990|https://www.construmart.cl/lavadero-tq2-42-x-48-cm-15-l-plastico-73885|Lavadero TQ2 42 x 48 cm 15 L Plástico|
+PY-001|1|3700|https://www.construmart.cl/adhesivo-ceramico-polvo-sikaceram-50-211644|Adhesivo Cerámico Polvo SikaCeram-50 Piso/Muro 25 kg|
+TA-001|1|7090|https://www.construmart.cl/plancha-zinc-aluminio-az-150-acanalad-23361|Plancha Zinc Aluminio AZ-150 Acanalada 0,35 x 851 x 2000 mm|
+TA-009|1|7590|https://www.construmart.cl/plancha-zinc-aluminio-az-150-5v-035-x-23364|Plancha Zinc Aluminio AZ-150 5V 0,35 x 895 x 2000 mm|
+TA-010|1|8490|https://www.construmart.cl/plancha-zinc-aluminio-az-150-5v-035-x-23365|Plancha Zinc Aluminio AZ-150 5V 0,35 x 895 x 2500 mm|
+TA-011|1|10190|https://www.construmart.cl/plancha-zinc-aluminio-az-150-5v-035-x-23366|Plancha Zinc Aluminio AZ-150 5V 0,35 x 895 x 3000 mm|
+TA-015|1|12390|https://www.construmart.cl/plancha-policarbonato-ondulado-05-38447001|Plancha Policarbonato Ondulado 0,5 x 812 x 2500 mm Bronce|
+TA-017|1|19390|https://www.construmart.cl/plancha-policarbonato-ondulado-05-38459002|Plancha Policarbonato Ondulado 0,5 x 812 x 3660 mm Transparente|
+FM-001|1|17290|https://www.construmart.cl/malla-cerco-1g-185-x-3m-249597|Malla cerco 1G 1,85 x 3m|
+FM-014|1|12990|https://www.construmart.cl/pilar-economico-15-x-15-cm-3-m-en-fe-224508|Pilar Económico 15 x 15 cm 3 m en Fe 8 mm|Es de 15 x 15 cm y el nuestro de 10 x 10 cm
+TF-002|1|1230|https://www.construmart.cl/tornillo-volcanita-metal-punta-fina-6-84838|Tornillo Volcanita Metal Punta Fina #6 x 1" 100 un Fosfatado|Caja de 100 unidades; falta confirmar si nuestro precio es por unidad o por caja
+TF-003|1|1510|https://www.construmart.cl/tornillo-volcanita-metal-punta-fina-6-84840|Tornillo Volcanita Metal Punta Fina #6 x 1 1/4" 100 un Fosfatado|Caja de 100 unidades; falta confirmar si nuestro precio es por unidad o por caja
+TF-004|1|1850|https://www.construmart.cl/tornillo-volcanita-metal-punta-fina-6-84842|Tornillo Volcanita Metal Punta Fina #6 x 1 5/8" 100 un Fosfatado|Caja de 100 unidades; falta confirmar si nuestro precio es por unidad o por caja
+TF-005|1|2690|https://www.construmart.cl/tornillo-volcanita-metal-punta-fina-6-84844|Tornillo Volcanita Metal Punta Fina #6 x 2" 100 un Fosfatado|Caja de 100 unidades; falta confirmar si nuestro precio es por unidad o por caja
+TF-007|1|5890|https://www.construmart.cl/tornillo-volcanita-madera-crs-8-x-3-1-84848|Tornillo Volcanita Madera CRS #8 x 3" 100 un Fosfatado|Caja de 100 unidades; falta confirmar si nuestro precio es por unidad o por caja
+TF-009|1|9190|https://www.construmart.cl/tornillo-autoperforante-golilla-hexag-81658|Tornillo Autoperforante Golilla Hexagonal Punta Broca #12 x 1" Zincado 100 un|Caja de 100 unidades; falta confirmar si nuestro precio es por unidad o por caja
+TF-010|1|9890|https://www.construmart.cl/tornillo-autoperforante-golilla-hexag-81659|Tornillo Autoperforante Golilla Hexagonal Punta Broca #12 x 1 1/2" Zincado 100 un|Caja de 100 unidades; falta confirmar si nuestro precio es por unidad o por caja
+EL-002|1|1490|https://www.construmart.cl/caja-chuqui-pvc-canaleta-y-tubo-blan-222999|Caja Chuqui PVC Canaleta Y Tubo Blanco Hoffens|
+EL-016|1|28990|https://www.construmart.cl/caja-empalme-metalica-americana-reduc-56566|Caja Empalme Metálica Americana Reducida 20 x 43 x 15 cm Gris|
+EL-020|1|790|https://www.construmart.cl/tubo-pvc-conduit-categoria-iv-cement-112637|Tubo PVC Conduit Categoría IV Cementar 16 mm 3 m|
+EL-021|1|1090|https://www.construmart.cl/tubo-pvc-conduit-categoria-iv-cement-112638|Tubo PVC Conduit Categoría IV Cementar 20 mm 3 m|
+EL-023|1|15990|https://www.construmart.cl/tubo-pvc-corrugado-conduit-20-mm-25-250925|Tubo Pvc Corrugado Conduit 20 Mm 25 M|
+EL-029|1|170|https://www.construmart.cl/curva-90-pvc-conduit-cementar-16-mm-112648|Curva 90° PVC Conduit Cementar 16 mm|
+EL-030|1|110|https://www.construmart.cl/curva-90-pvc-conduit-cementar-20-mm-112649|Curva 90° PVC Conduit Cementar 20 mm|
+EL-035|1|110|https://www.construmart.cl/copla-pvc-conduit-cementar-16-mm-112652|Copla PVC Conduit Cementar 16 mm|
+EL-037|1|140|https://www.construmart.cl/copla-pvc-conduit-cementar-25-mm-112653|Copla PVC Conduit Cementar 25 mm|
+EL-038|1|290|https://www.construmart.cl/salida-caja-pvc-conduit-cementar-16-112654|Salida Caja PVC Conduit Cementar 16 mm|
+GB-004|1|2230|https://www.construmart.cl/aislante-para-caneria-12-15-mm-2-m-218615|Aislante Para Cañería 1/2" 15 mm 2 m|
+GB-011|1|1390|https://www.construmart.cl/tee-cobre-so-so-so-12-223375|Tee Cobre SO-SO-SO 1/2"|
+GB-015|1|1090|https://www.construmart.cl/codo-cobre-so-so-12-223377|Codo Cobre SO-SO 1/2"|
+GB-036|1|4290|https://www.construmart.cl/cachimba-recta-hi-izquierdo-38-con-e-249397|Cachimba Recta HI Izquierdo 3/8" Con Espiga 1/2"|
+GB-038|1|4990|https://www.construmart.cl/mango-de-ducha-frankfor-cromado-225342|Mango De Ducha Frankfor Cromado|
+GB-039|1|24990|https://www.construmart.cl/juego-de-ducha-eurospa-3-funciones-c-212562|Juego De Ducha Eurospa 3 Funciones Cromado|
+GB-040|1|4990|https://www.construmart.cl/juego-de-ducha-eco-1-funcion-blanco-225344|Juego De Ducha Eco 1 Función Blanco|
+GB-069|1|1890|https://www.construmart.cl/rejilla-pileta-redonda-blanca-4-79332|Rejilla Pileta Redonda Blanca 4"|
+GB-072|1|16690|https://www.construmart.cl/kit-reparacion-estanque-wc-196524|Kit Reparación Estanque WC|
+GB-074|1|990|https://www.construmart.cl/reduccion-pvc-sanitario-50-x-40-mm-29312|Reducción PVC Sanitario 50 x 40 mm|
+GB-075|1|990|https://www.construmart.cl/buje-reduccion-pvc-presion-corto-ceme-29560|Buje Reduccion PVC Presión Corto Cementar 40 x 32 mm|
+GB-076|1|6680|https://www.construmart.cl/valvula-de-pie-1-acero-inoxidable-ba-239569|Válvula De Pie 1" Acero Inoxidable Baico|
+GB-077|1|11990|https://www.construmart.cl/valvula-retencion-1-acero-inoxidable-72994|Válvula Retención 1" Acero Inoxidable|
+GB-078|1|9990|https://www.construmart.cl/combinacion-lavaplatos-arizona-226499|Combinación Lavaplatos Arizona|
+GB-086|1|4090|https://www.construmart.cl/flexible-de-ducha-16-m-stutgart-crom-225347|Flexible De Ducha 1,6 m Stutgart Cromado|
+GB-089|1|7090|https://www.construmart.cl/llave-bola-jardin-he-12-x-34-35323|Llave Bola Jardín HE 1/2 x 3/4"|
+GB-093|1|5490|https://www.construmart.cl/valvula-bola-hi-hi-12-74240|Válvula Bola HI-HI 1/2"|
+GB-095|1|10390|https://www.construmart.cl/valvula-bola-hi-hi-1-41015|Válvula Bola HI-HI 1"|
+PS-005|1|1290|https://www.construmart.cl/tee-pvc-sanitario-40-x-40-mm-gris-29286|Tee PVC Sanitario 40 x 40 mm Gris|
+PS-007|1|3190|https://www.construmart.cl/tee-pvc-sanitario-75-x-75-mm-gris-29290|Tee PVC Sanitario 75 x 75 mm Gris|
+PS-008|1|3390|https://www.construmart.cl/tee-pvc-sanitario-110-x-110-mm-29294|Tee PVC Sanitario 110 x 110 mm|
+PS-040|1|1290|https://www.construmart.cl/tapa-tubo-pvc-sanitario-50-mm-29447|Tapa Tubo PVC Sanitario 50 mm|
+CB-002|1|7290|https://www.construmart.cl/tubo-bajada-pvc-p-25-80-mm-3-m-marron-57050|Tubo Bajada PVC P-25 80 mm 3 m Marrón|
+CB-007|1|5090|https://www.construmart.cl/bajada-cementar-pvc-p-25-marron-30808|Bajada Cementar PVC P-25 Marrón|
+CB-013|1|7390|https://www.construmart.cl/tubo-bajada-pvc-p-25-80-mm-3-m-blanco-29321|Tubo Bajada PVC P-25 80 mm 3 m Blanco|
+PH-004|1|7990|https://www.construmart.cl/tubo-pvc-presion-pn-10-40-mm-6-m-177795|Tubo PVC Presión PN-10 40 mm 6 m|
+PH-005|1|190|https://www.construmart.cl/terminal-pvc-presion-cementar-hi-20-m-29542|Terminal PVC Presión Cementar HI 20 mm 1/2"|
+PH-007|1|630|https://www.construmart.cl/terminal-pvc-presion-cementar-hi-25-m-29543|Terminal PVC Presión Cementar HI 25 mm 3/4"|
+PH-008|1|240|https://www.construmart.cl/terminal-pvc-presion-cementar-he-25-m-29552|Terminal PVC Presión Cementar HE 25 mm 3/4"|
+PH-009|1|1190|https://www.construmart.cl/terminal-pvc-presion-cementar-hi-32-m-29544|Terminal PVC Presión Cementar HI 32 mm 1"|
+PH-011|1|1190|https://www.construmart.cl/terminal-pvc-presion-cementar-hi-32-m-29544|Terminal PVC Presión Cementar HI 32 mm 1"|
+PH-015|1|1490|https://www.construmart.cl/terminal-pvc-presion-cementar-he-50-226954|Terminal PVC Presión Cementar HE 50 mm 1 1/2"|
+PH-016|1|200|https://www.construmart.cl/copla-pvc-presion-cementar-20-mm-29532|Copla PVC Presión Cementar 20 mm|
+PH-018|1|1090|https://www.construmart.cl/copla-pvc-presion-cementar-40-mm-29535|Copla PVC Presión Cementar 40 mm|
+PH-021|1|210|https://www.construmart.cl/tee-pvc-presion-cementar-20-mm-29500|Tee PVC Presión Cementar 20 mm|
+PH-022|1|350|https://www.construmart.cl/tee-pvc-presion-cementar-25-mm-29501|Tee PVC Presión Cementar 25 mm|
+PH-026|1|190|https://www.construmart.cl/codo-pvc-presion-cementar-20-mm-90-29476|Codo PVC Presión Cementar 20 mm 90°|
+PH-027|1|450|https://www.construmart.cl/codo-pvc-presion-cementar-hi-20-mm-12-29487|Codo PVC Presión Cementar HI 20 mm 1/2'' 90°|
+PH-028|1|220|https://www.construmart.cl/codo-pvc-presion-cementar-25-mm-90-29477|Codo PVC Presión Cementar 25 mm 90°|
+PH-030|1|350|https://www.construmart.cl/codo-pvc-presion-cementar-32-mm-90-29478|Codo PVC Presión Cementar 32 mm 90°|
+PH-033|1|990|https://www.construmart.cl/codo-pvc-presion-cementar-hi-25-mm-34-29488|Codo PVC Presión Cementar HI 25 mm 3/4" 90°|
+PH-034|1|1390|https://www.construmart.cl/codo-pvc-presion-cementar-40-mm-90-29479|Codo PVC Presión Cementar 40 mm 90°|
+PH-045|1|350|https://www.construmart.cl/buje-reduccion-pvc-presion-corto-ceme-29559|Buje Reducción PVC Presión Corto Cementar 32 x 25 mm|
+PH-048|1|1640|https://www.construmart.cl/buje-reduccion-pvc-presion-corto-ceme-29565|Buje Reduccion PVC Presión Corto Cementar 50 x 40 mm|
+PH-057|1|6690|https://www.construmart.cl/valvula-bola-compacta-pvc-cementar-50-16167|Válvula Bola Compacta PVC cementar 50 mm|
+PH-060|1|2790|https://www.construmart.cl/union-americana-pvc-presion-cementar-29523|Unión Americana PVC Presión Cementar 20 mm|
+PH-064|1|6990|https://www.construmart.cl/union-americana-pvc-presion-cementar-29527|Unión Americana PVC Presión Cementar 50 mm|
+PP-010|1|4290|https://www.construmart.cl/terminal-ppr-so-hi-32-mm-1-258301|Terminal PPR SO-HI 32 mm 1"|
+PP-013|1|290|https://www.construmart.cl/codo-ppr-so-so-20-mm-90-258092|Codo PPR SO-SO 20 mm 90°|
+PP-015|1|630|https://www.construmart.cl/codo-ppr-so-so-32-mm-90-258094|Codo PPR SO-SO 32 mm 90°|
+PP-021|1|140|https://www.construmart.cl/copla-ppr-so-so-20-mm-258082|Copla PPR SO-SO 20 mm|
+PP-027|1|490|https://www.construmart.cl/tee-ppr-so-25-mm-258160|Tee PPR SO 25 mm|
+PP-036|1|170|https://www.construmart.cl/tapon-ppr-so-20-mm-258281|Tapón PPR SO 20 mm|
+PP-037|1|170|https://www.construmart.cl/tapon-ppr-so-25-mm-258282|Tapón PPR SO 25 mm|
+PP-038|1|200|https://www.construmart.cl/abrazadera-ppr-autolock-20-mm-258323|Abrazadera PPR Autolock 20 mm|
+PP-039|1|310|https://www.construmart.cl/abrazadera-ppr-autolock-25-mm-258324|Abrazadera PPR Autolock 25 mm|
+PP-040|1|1590|https://www.construmart.cl/union-americana-ppr-so-so-20-x-20-mm-258260|Unión Americana PPR SO-SO 20 x 20 mm|
+PR-002|1|48990|https://www.construmart.cl/caneria-polietileno-34-rollo-100-m-236740|Cañería Polietileno 3/4" Rollo 100 m|
+PR-021|3|790|https://www.construmart.cl/codo-plansa-12-90-3-un-56186|Codo Plansa 1/2" 90° 3 un|
+HE-006|1|38990|https://www.construmart.cl/sierra-caladora-650-w-245822|Sierra Caladora 650 W|Es de 650 W y la nuestra (Bosch GST75E) de 710 W
+HE-016|1|64590|https://www.construmart.cl/lijadora-roto-orbital-5-300-w-216900|Lijadora Roto Orbital 5" 300 W|
+HE-017|1|30690|https://www.construmart.cl/cortadora-de-ceramica-f500a-50-cm-208963|Cortadora de Cerámica F500A 50 cm|
+PI-008|1|12890|https://www.construmart.cl/esmalte-sintetico-cereluxe-14-gl-n-30152003|Esmalte Sintético Cereluxe 1/4 GL Negro Brillante|
+PI-009|1|12890|https://www.construmart.cl/esmalte-sintetico-cereluxe-14-gl-n-30152003|Esmalte Sintético Cereluxe 1/4 GL Negro Brillante|
+PI-012|1|28590|https://www.construmart.cl/oleo-sintetico-constructor-1-gl-ca-30271010|Óleo Sintético Constructor 1 GL Café Moro|
+PI-013|1|28590|https://www.construmart.cl/oleo-sintetico-constructor-1-gl-bl-30271006|Óleo Sintético Constructor 1 GL Blanco|
+PI-015|1|28590|https://www.construmart.cl/oleo-sintetico-constructor-1-gl-bl-30271006|Óleo Sintético Constructor 1 GL Blanco|
+PI-016|1|28590|https://www.construmart.cl/oleo-sintetico-constructor-1-gl-bl-30271006|Óleo Sintético Constructor 1 GL Blanco|
+PI-018|1|28590|https://www.construmart.cl/oleo-sintetico-constructor-1-gl-bl-30271006|Óleo Sintético Constructor 1 GL Blanco|
+PI-020|1|28590|https://www.construmart.cl/oleo-sintetico-constructor-1-gl-bl-30271006|Óleo Sintético Constructor 1 GL Blanco|
+PI-021|1|28590|https://www.construmart.cl/oleo-sintetico-constructor-1-gl-bl-30271006|Óleo Sintético Constructor 1 GL Blanco|
+PI-026|1|75360|https://www.construmart.cl/esmalte-al-agua-constructor-4-gl-bla-251207|Esmalte Al Agua Constructor 4 GL Blanco|
+PI-027|1|34990|https://www.construmart.cl/esmalte-al-agua-pieza-y-fachada-1-30372004|Esmalte Al Agua Pieza Y Fachada 1 GL Blanco|
+PI-028|1|34990|https://www.construmart.cl/esmalte-al-agua-pieza-y-fachada-1-30372004|Esmalte Al Agua Pieza Y Fachada 1 GL Blanco|
+PI-029|1|34990|https://www.construmart.cl/esmalte-al-agua-pieza-y-fachada-1-30372004|Esmalte Al Agua Pieza Y Fachada 1 GL Blanco|
+PI-032|1|34990|https://www.construmart.cl/esmalte-al-agua-pieza-y-fachada-1-30372004|Esmalte Al Agua Pieza Y Fachada 1 GL Blanco|
+PI-033|1|34990|https://www.construmart.cl/esmalte-al-agua-pieza-y-fachada-1-30372004|Esmalte Al Agua Pieza Y Fachada 1 GL Blanco|
+PI-034|1|34990|https://www.construmart.cl/esmalte-al-agua-pieza-y-fachada-1-30372004|Esmalte Al Agua Pieza Y Fachada 1 GL Blanco|
+PI-036|1|34990|https://www.construmart.cl/esmalte-al-agua-pieza-y-fachada-1-30372004|Esmalte Al Agua Pieza Y Fachada 1 GL Blanco|
+PI-060|1|10790|https://www.construmart.cl/protector-de-madera-cerestain-14-g-30024003|Protector De Madera Cerestain 1/4 GL Alerce Mate|
+CL-004|1|4990|https://www.easy.cl/grapa-1-12-x-8-mm-galvanizada-1-kilo-inchalam-148060/p|Grapa 1 1/2 x 8 mm galvanizada 1 kilo Inchalam|
+CL-007|1|51990|https://www.easy.cl/alambre-negro-n-14-25-kilos-1542838/p|Alambre N° 14 negro 25 kg|
+FG-008|1|319990|https://www.easy.cl/motobomba-gasolina-3x3-82hydp80-7-hp-agua-limpia-1456585/p|Motobomba gasolina 3x3 82HYDP80 7 HP agua limpia|
+GB-002|1|149990|https://www.easy.cl/mueble-base-lavaplatos-120-izquierdo-blanco-118-cm-1510403/p|Mueble base lavaplatos 120 izquierdo blanco 118 cm|
+PV-001|1|89990|https://www.easy.cl/puerta-pino-oregon-nahuel-80x200-cm-1074810/p|Puerta Pino Oregón Nahuel 80x200 cm|
+PV-002|1|99990|https://www.easy.cl/puerta-pino-radiata-italia-90x200-cm-multimarca-861039/p|Puerta Pino Radiata Italia 90x200 cm Multimarca|
+MT-011|1|9010|https://www.easy.cl/fibrocemento-permanit-uso-base-4x1200x2400-mm-118528/p|Fibrocemento Permanit uso base 4x1200x2400 mm|
+MT-012|1|18490|https://www.easy.cl/plancha-fibrocemento-6x1200x2400-mm-permanit-ranurado-pizarreno-500860/p|Plancha fibrocemento 6x1200x2400 mm Permanit ranurado Pizarreño|
+MT-013|1|19011|https://www.easy.cl/plancha-fibrocemento-6x1200x2400-mm-permanit-base-ceramica-pizarreno-118540/p|Plancha fibrocemento 6x1200x2400 mm Permanit base cerámica Pizarreño|
+MT-016|1|4490|https://www.easy.cl/siding-fibrocemento-6x190x3660-mm-natural-pizarreno-cedral-108463/p|Siding fibrocemento 6x190x3660 mm natural Pizarreño Cedral|
+MT-020|1|2890|https://www.easy.cl/pino-impregnado-micronizado-2x2-32-m-1155429/p|Pino impregnado micronizado 2x2 3,2 m|
+MT-021|1|4750|https://www.easy.cl/pino-impregnado-micronizado-2x3-32-m-1155430/p|Pino impregnado micronizado 2x3 3,2 m|
+PA-006|1|7390|https://www.easy.cl/perfil-cuadrado-20x20x2-mm-6-m-63-kg-119257/p|Perfil cuadrado 20X20X2 mm 6 m (6,3 kg)|
+PA-013|1|48190|https://www.easy.cl/perfil-rectangulo-100x50x3-mm-6-m-396-kg-119328/p|Perfil rectángulo 100X50X3 mm 6 m (39,6 kg)|
+PA-015|1|14590|https://www.easy.cl/perfil-rectangulo-40x30x2-mm-6-m-1194-kg-119319/p|Perfil rectángulo 40X30X2 mm 6 m (11,94 kg)|
+BP-004|1|9320|https://www.easy.cl/rueda-placa-50-mm-piso-portones-ducasse-industrial-201887/p|Rueda placa 50 mm piso portones Ducasse Industrial|
+CE-005|1|8250|https://www.easy.cl/manilla-o-tirador-danes-n1-fe-6-mk3dzlffqx/p|Manilla o tirador Danés N°1, FE-6|
+CE-010|1|10290|https://www.easy.cl/hilo-12-g2-x-metros-zinc-imporper-239505/p|Hilo 1/2'' G2 x metros zinc Imporper|
+SO-002|1|550|https://www.easy.cl/vidrio-para-mascara-de-soldar-oscuro-garmendia-225342/p|Vidrio para máscara de soldar oscuro Garmendia|
+BR-002|1|5500|https://www.easy.cl/punta-phillips-torsion-ph2-x-50mm-kwb-127052-mkz7nybrl4/p|Punta Phillips Torsion Ph2 X 50mm Kwb 127052|
+EF-004|1|80990|https://www.easy.cl/camara-de-inspeccion-60-litros-1355822/p|Cámara de inspección 60 litros|
+EF-005|1|58990|https://www.easy.cl/camara-distribuidora-de-drenes-100-litros-1355820/p|Cámara distribuidora de drenes 100 litros|
+PY-002|1|14240|https://www.easy.cl/sikaceram-100-pegamento-para-porcelanato-25kg-mk8lrv0zde/p|SikaCeram-100 Pegamento Para Porcelanato 25kg|
+PY-003|1|9990|https://www.easy.cl/adhesivo-ceramica-en-pasta-a-c-6-kg-162095/p|Adhesivo cerámica en pasta A-C 6 kg|
+TA-005|1|10290|https://www.easy.cl/plancha-zincalum-acanalada-03x851x3660-mm-118899/p|Plancha zincalum acanalada 0,3x851x3660 mm|
+TA-013|1|53190|https://www.easy.cl/policarbonato-alveolar-2100x2900x4mm-opal-dvp-mkyw82f4u7/p|Policarbonato Alveolar 2100x2900x4mm Opal Dvp|
+TA-020|15|3490|https://www.easy.cl/tope-plancha-policarbonato-ondulado-transparente-15-un-dvp-mkn4bun47z/p|Tope Plancha Policarbonato Ondulado Transparente 15 Un Dvp|
+FM-006|1|89990|https://www.easy.cl/malla-ecosol-acero-galvanizado-r25-150x25-m-812057/p|Malla ecosol acero galvanizado R25 1,50x25 m|
+TF-001|1|3080|https://www.easy.cl/tornillo-volcanita-pfn6x34-250-unidades-mamut-1096660/p|Tornillo volcanita pfn.6x3/4 250 unidades Mamut|Caja de 250 unidades; falta confirmar si nuestro precio es por unidad o por caja
+TF-006|1|12990|https://www.easy.cl/tornillo-volcanita-p-broca-z-6x212-bal-300u-cpta-imporper-659053/p|Tornillo volcanita p broca z 6x21/2 bal 300u c/pta Imporper|Balde de 300 unidades; falta confirmar si nuestro precio es por unidad o por caja
+TF-012|1|7620|https://www.easy.cl/tornillo-turbo-screw-14-60x100-mm-zincado-24-unidades-mamut-1187783/p|Tornillo turbo screw #14 6,0x100 mm zincado 24 unidades Mamut|Caja de 24 unidades; falta confirmar si nuestro precio es por unidad o por caja
+TF-013|1|8630|https://www.easy.cl/tornillo-turbo-screw-14-60x120-mm-zincado-24-unidades-mamut-1187784/p|Tornillo turbo screw #14 6,0x120 mm zincado 24 unidades Mamut|Caja de 24 unidades; falta confirmar si nuestro precio es por unidad o por caja
+EL-003|1|3290|https://www.easy.cl/foco-proyector-led-reflector-10w-ip65-ik08-luz-blanca-sec-negro-blanco-frio-mk0zvdb21b/p|Foco Proyector Led Reflector 10w Ip65 Ik08 Luz Blanca|
+EL-006|1|3690|https://www.easy.cl/placa-armada-con-interruptor-doble-16a-915-dorado-schneider-1349380/p|Placa armada con interruptor doble 16A 9/15 dorado Schneider|
+EL-007|1|4890|https://www.easy.cl/placa-armada-con-interruptor-triple-16a-932-dorado-schneider-1349383/p|Placa armada con interruptor triple 16A 9/32 dorado Schneider|
+EL-008|1|1990|https://www.easy.cl/calota-1-puesto-riel-din-blanco-mec-172879/p|Calota 1 puesto Riel DIN Blanco MEC|
+EL-024|1|3390|https://www.easy.cl/tubo-conduit-16-mm-6-m-pvc-235155/p|Tubo conduit 16 mm 6 m PVC|
+EL-026|1|2390|https://www.easy.cl/tubo-conduit-25-mm-x-6-m-1403689/p|Tubo Conduit 25 mm x 6 m|
+EL-027|1|2190|https://www.easy.cl/tubo-conduit-32-mm-x-6-m-1403691/p|Tubo Conduit 32 mm x 6 m|
+EL-031|1|290|https://www.easy.cl/curva-90-pcv-25-mm-conduit-tigre-1183774/p|Curva 90° PVC 25 mm Conduit Tigre|
+EL-040|1|560|https://www.easy.cl/salida-caja-conduit-25-mm-1475502/p|Salida caja conduit 25 mm|
+EL-049|1|47990|https://www.easy.cl/cable-thhn-plus-100-m-14awg-blanco-cocesa-175536/p|Cable THHN plus 100 m 14AWG blanco Cocesa|
+EL-050|1|74990|https://www.easy.cl/cable-thhn-plus-100-m-12awg-blanco-cocesa-174777/p|Cable THHN plus 100 m 12AWG blanco Cocesa|
+EL-051|1|47990|https://www.easy.cl/cable-thhn-plus-100-m-14awg-blanco-cocesa-175536/p|Cable THHN plus 100 m 14AWG blanco Cocesa|
+EL-052|1|74990|https://www.easy.cl/cable-thhn-plus-100-m-12awg-blanco-cocesa-174777/p|Cable THHN plus 100 m 12AWG blanco Cocesa|
+EL-053|1|74990|https://www.easy.cl/cable-thhn-plus-100-m-12awg-verde-cocesa-175513/p|Cable THHN plus 100 m 12AWG verde Cocesa|
+EL-055|1|27500|https://www.easy.cl/cable-paralelo-multifilar-2x20-awg-100-m-28x015-mm-negro-mkpelp5zi9/p|Cable paralelo multifilar 2x20 AWG 100 m negro|
+EL-056|1|27500|https://www.easy.cl/cable-paralelo-multifilar-2x20-awg-100-m-28x015-mm-negro-mkpelp5zi9/p|Cable paralelo multifilar 2x20 AWG 100 m negro|
+EL-057|1|27500|https://www.easy.cl/cable-paralelo-multifilar-2x20-awg-100-m-28x015-mm-negro-mkpelp5zi9/p|Cable paralelo multifilar 2x20 AWG 100 m negro|
+EL-059|1|2890|https://www.easy.cl/cable-caleco-3-x-25-mm-1-mt-lineal-cocesa-174853/p|Cable caleco 3 x 2,5 mm 1 mt lineal Cocesa|
+EL-061|6|8990|https://www.easy.cl/cable-de-parlante-star-2x075-mm-inakustik-rollo-6-mt-mkt0mcmikz/p|Cable de Parlante Star 2X0,75 mm Inakustik Rollo 6 mt|
+GB-007|10|15990|https://www.easy.cl/pack-10-terminal-bronce-12-so-he-nibsa-cobre-gasfiteria-mkbo7ri2lz/p|Pack 10 Terminal Bronce 1/2" SO-HE Nibsa|
+GB-016|1|990|https://www.easy.cl/codo-12-koalition-1289000/p|Codo 1/2'' Koalition|
+GB-018|1|2190|https://www.easy.cl/codo-34-koalition-1287599/p|Codo 3/4'' Koalition|
+GB-019|1|2190|https://www.easy.cl/codo-34-koalition-1287599/p|Codo 3/4'' Koalition|
+GB-026|1|1490|https://www.easy.cl/bushing-de-bronce-12-x-38-he-hi-nibsa-190239/p|Bushing de bronce 1/2 x 3/8 he hi Nibsa|
+GB-027|1|2190|https://www.easy.cl/bushing-de-bronce-34-x-12-he-hi-nibsa-190241/p|Bushing de bronce 3/4 x 1/2 he hi Nibsa|
+GB-028|1|2190|https://www.easy.cl/bushing-de-bronce-34-x-12-he-hi-nibsa-190241/p|Bushing de bronce 3/4 x 1/2 he hi Nibsa|
+GB-029|1|2590|https://www.easy.cl/niple-bronce-he-he-12-grifesa-190906/p|Niple bronce HE HE 1/2'' Grifesa|
+GB-030|1|2590|https://www.easy.cl/niple-bronce-he-he-12-grifesa-190906/p|Niple bronce HE HE 1/2'' Grifesa|
+GB-050|1|19990|https://www.easy.cl/soplete-pg800-cartucho-gas-190-gr-guantes-providus-1208862/p|Soplete PG800 + cartucho gas 190 gr + guantes Providus|
+GB-051|1|21990|https://www.easy.cl/soplete-pistola-glp-pg400m-providus-910803/p|Soplete pistola GLP PG400M Providus|
+GB-054|1|5990|https://www.easy.cl/pistola-riego-acoples-capri-azul-1421286/p|Pistola riego + acoples Capri azul|
+GB-055|1|990|https://www.easy.cl/adaptador-macho-plastico-12-34-y-1-9000648/p|Adaptador macho plástico 1/2-3/4 y 1''|
+GB-056|1|990|https://www.easy.cl/adaptador-hembra-34-plastico-9000652/p|Adaptador hembra 3/4 plástico|
+GB-057|1|14990|https://www.easy.cl/aspersor-impacto-12-estaca-2-punto-metal-roots-9004000/p|Aspersor impacto 1/2 estaca 2 punto metal Roots|
+GB-058|1|13990|https://www.easy.cl/aspersor-impacto-zinc-12-1476740/p|Aspersor impacto zinc 1/2"|
+GB-059|1|2550|https://www.easy.cl/sifon-lavatorio-1-14-hoffens-191150/p|Sifón lavatorio 1 1/4 Hoffens|
+GB-064|1|11990|https://www.easy.cl/sifon-lavaplatos-pp-1-12-con-entrada-doble-mk0u06ro4h/p|Sifón Lavaplatos PP 1 1/2'' con Entrada Doble|
+GB-073|1|2990|https://www.easy.cl/flexible-agua-sanitario-hi-hi-12x78-40-cm-1399625/p|Flexible agua sanitario HI-HI 1/2x7/8" 40 cm|
+GB-085|1|5490|https://www.easy.cl/flexible-llave-12-x-78-angular-30cm-flustem-1128325/p|Flexible llave 1/2 x 7/8'' angular 30cm Flustem|
+GB-087|1|4770|https://www.easy.cl/conexion-para-unir-sifon-con-lavaplatos-hoffens-190021/p|Conexión para unir sifón con lavaplatos Hoffens|
+GB-096|1|1990|https://www.easy.cl/valvula-de-bola-pvc-12-20-mm-compacta-cementar-ld-mkr8ow02eu/p|Válvula de Bola Pvc 1/2" 20 mm Compacta Cementar Ld|
+GB-098|1|3290|https://www.easy.cl/llave-angular-he-he-12-con-accesorio-pared-taumm-mkm3c1767n/p|Llave Angular He-he 1/2 Con Accesorio Pared Taumm|
+GB-103|1|8990|https://www.easy.cl/conexion-tuerca-storz-he-2-aluminio-hoffens-1358448/p|Conexión tuerca Storz HE 2 aluminio Hoffens|
+GB-104|1|990|https://www.easy.cl/acople-rapido-sin-stop-12-plastico-9000655/p|Acople rápido sin stop 1/2'' plástico|
+GB-105|1|990|https://www.easy.cl/acople-rapido-stop-34-plastico-roots-9000657/p|Acople rápido stop 3/4'' plástico Roots|
+GB-107|1|500|https://www.easy.cl/union-doble-12-hoffens-486033/p|Unión doble 1/2 Hoffens|
+PS-019|1|3090|https://www.easy.cl/vee-reduccion-pvc-sanitario-110-x-40-mm-hoffens-237111/p|Vee reducción pvc sanitario 110 x 40 mm Hoffens|
+PS-031|1|1090|https://www.easy.cl/copla-pvc-sanitario-50-mm-hoffens-237134/p|Copla pvc sanitario 50 mm Hoffens|
+PS-032|1|1590|https://www.easy.cl/copla-pvc-sanitario-75-mm-hoffens-237135/p|Copla pvc sanitario 75 mm Hoffens|
+PS-045|1|890|https://www.easy.cl/abrazadera-pvc-sanitario-40-mm-vinilit-449637/p|Abrazadera pvc sanitario 40 mm Vinilit|
+CB-001|1|8590|https://www.easy.cl/canaleta-agua-lluvia-110mm-4mts-cafe-dvp-mk9k4clydf/p|Canaleta Agua Lluvia 110mm 4mts Café Dvp|
+CB-003|1|1250|https://www.easy.cl/union-canaleta-pvc-cafe-1211422/p|Unión canaleta PVC café|
+CB-004|1|3290|https://www.easy.cl/codo-bajada-para-canaleta-agua-lluvia-80mm-90-cafe-dvp-mkcq560st2/p|Codo Bajada Para Canaleta Agua Lluvia 80mm 90° Café Dvp|
+CB-008|1|3490|https://www.easy.cl/esquinero-90-pvc-cafe-1211427/p|Esquinero 90º PVC café|
+CB-009|1|1120|https://www.easy.cl/tapa-canaleta-pvc-cafe-1211429/p|Tapa canaleta PVC café|
+CB-011|1|1700|https://www.easy.cl/cadena-plastica-cafe-1-mt-esco-plastica-812171/p|Cadena plástica café 1 mt Esco plastica|
+CB-015|1|3490|https://www.easy.cl/esquinero-90-pvc-blanco-1211446/p|Esquinero 90º PVC blanco|
+CB-018|1|1120|https://www.easy.cl/tapa-canaleta-pvc-blanco-1211448/p|Tapa canaleta PVC blanco|
+CB-019|1|3290|https://www.easy.cl/codo-bajada-para-canaleta-agua-lluvia-80mm-90-blanco-dvp-mkta1io4vt/p|Codo Bajada Para Canaleta Agua Lluvia 80mm 90° Blanco Dvp|
+CB-022|1|1530|https://www.easy.cl/cadena-plastica-blanco-1-mt-esco-plastica-530924/p|Cadena plástica blanco 1 mt Esco plastica|
+PH-010|1|310|https://www.easy.cl/terminal-pvc-he-32x1-mm-1505954/p|Terminal PVC HE 32x1 mm|
+PH-051|1|1190|https://www.easy.cl/niple-he-he-pvc-1-1505977/p|Niple HE HE PVC 1"|
+PH-052|1|1090|https://www.easy.cl/niple-he-he-pvc-34-1505971/p|Niple HE HE PVC 3/4"|
+PH-054|1|1990|https://www.easy.cl/valvula-de-bola-pvc-12-20-mm-compacta-cementar-ld-mkr8ow02eu/p|Válvula de Bola Pvc 1/2" 20 mm Compacta Cementar Ld|
+PP-004|1|3990|https://www.easy.cl/terminal-termofusion-hi-20x12-ppr-koalition-940539/p|Terminal termofusión HI 20x1/2 PPR Koalition|
+PP-006|1|2490|https://www.easy.cl/terminal-he-25x12-ppr-koalition-940534/p|Terminal HE 25x1/2 PPR Koalition|
+PP-007|1|4390|https://www.easy.cl/terminal-he-25x34-ppr-koalition-940533/p|Terminal HE 25x3/4 PPR Koalition|
+PP-008|1|3490|https://www.easy.cl/terminal-hi-25x12-ppr-koalition-940537/p|Terminal HI 25x1/2 PPR Koalition|
+PP-009|1|3490|https://www.easy.cl/terminal-hi-25x34-ppr-koalition-940536/p|Terminal HI 25x3/4 PPR Koalition|
+PP-014|1|290|https://www.easy.cl/codo-25mm-90-ppr-koalition-940267/p|Codo 25mm 90° PPR Koalition|
+PP-016|1|1990|https://www.easy.cl/codo-termofusion-hi-20x12-ppr-koalition-940273/p|Codo termofusión HI 20x1/2 PPR Koalition|
+PP-017|1|2990|https://www.easy.cl/codo-termofusion-he-20x12-ppr-koalition-940277/p|Codo termofusión HE 20x1/2 PPR Koalition|
+PP-025|1|190|https://www.easy.cl/copla-red-2520-ppr-koalition-koalition-940542/p|Copla reducción 25x20 PPR Koalition|
+PP-029|1|1390|https://www.easy.cl/tee-termofusion-hi-20x12x20mm-pp-r-koalition-940516/p|Tee termofusión HI 20x1/2x20 mm PPR Koalition|
+PP-030|1|1990|https://www.easy.cl/tee-he-201220-ppr-koalition-koalition-940518/p|Tee HE 20x1/2x20 PPR Koalition|
+PP-031|1|690|https://www.easy.cl/tee-termofusion-reduccion-252025mm-pp-r-koalition-940260/p|Tee termofusión reducción 25x20x25 mm PPR Koalition|
+PP-034|1|8490|https://www.easy.cl/llave-de-paso-termofusion-20mm-metalica-ppr-koalition-940431/p|Llave de paso termofusión 20mm metálica PPR Koalition|
+PP-035|1|15990|https://www.easy.cl/llave-de-paso-25mm-metalica-ppr-koalit-koalition-940432/p|Llave de paso 25mm metálica PPR Koalition|
+PR-001|1|49990|https://www.easy.cl/100-mts-caneria-manguera-plansa-de-polietileno-12-mkblvlxz4a/p|100 m cañería manguera plansa de polietileno 1/2|
+PR-037|1|156990|https://www.easy.cl/manguera-reforzada-1-pulgada-rollo-50-metros-oscuro-verde-mkx16rfbkp/p|Manguera reforzada 1 pulgada rollo 50 metros verde|
+PR-040|1|5990|https://www.easy.cl/sello-tina-autoadhesivo-15-mmx-3-m-blanco-dvp-1094038/p|Sello tina autoadhesivo 15 mm x 3 m blanco Dvp|
+HE-002|1|316890|https://www.easy.cl/taladro-atornillador-percutor-18v-makita-13mm-makita-dhp483sy-mkb0vw8ag8/p|Taladro Atornillador Percutor 18V Makita 13mm DHP483SY|
+HE-003|1|56990|https://www.easy.cl/atornillador-inalambrico-36v-df001dwe-makita-con-maleta-y-puntas-mk9qhnqsnt/p|Atornillador Inalámbrico 3,6V DF001DWE Makita con Maleta y Puntas|
+HE-009|1|166990|https://www.easy.cl/cepillo-bosch-gho-26-82-d-mksnx7nrqo/p|Cepillo Bosch GHO 26-82 D|
+HE-014|1|49990|https://www.easy.cl/cepillo-carpintero-electrico-tl7508226-750-w-1394747/p|Cepillo carpintero eléctrico TL7508226 750 W|
+PI-001|1|34590|https://www.easy.cl/esmalte-sintetico-1-galon-cereluxe-blanco-brillante-ceresita-231864/p|Esmalte sintético 1 galón Cereluxe blanco brillante Ceresita|
+PI-031|1|33190|https://www.easy.cl/esmalte-al-agua-1-galon-piezafachada-rojo-colonial-satin-ceresita-231166/p|Esmalte al agua 1 galón Pieza&Fachada rojo colonial satín Ceresita|
+PI-035|1|33190|https://www.easy.cl/esmalte-al-agua-1-galon-piezafachada-marfil-oriental-satin-ceresita-446672/p|Esmalte al agua 1 galón Pieza&Fachada marfil oriental satín Ceresita|
+PI-037|1|7990|https://www.easy.cl/esmalte-al-agua-semibrillo-blanco-invierno-1-litro-bmac-mkme4wegxi/p|Esmalte al Agua Semibrillo Blanco Invierno 1 Litro BMAC|
+PI-038|1|7990|https://www.easy.cl/esmalte-al-agua-semibrillo-cafe-moro-1-litro-bmac-mk0xjkkgk6/p|Esmalte al Agua Semibrillo Café Moro 1 Litro BMAC|
+PI-042|1|25990|https://www.easy.cl/anticorrosivo-1-galon-estructural-rojo-mate-452554/p|Anticorrosivo 1 galón Estructural rojo mate|
+PI-049|1|25490|https://www.easy.cl/antioxido-1-galon-maestranza-verde-102788/p|Antióxido 1 galón Maestranza verde|
+PI-055|1|30450|https://www.easy.cl/protector-de-madera-1-galon-cerestain-roble-mate-ceresita-403024/p|Protector de madera 1 galón Cerestain roble mate Ceresita|
+PI-057|1|30450|https://www.easy.cl/protector-de-madera-1-galon-cerestain-palo-rosa-mate-ceresita-403025/p|Protector de madera 1 galón Cerestain palo rosa mate Ceresita|
+PI-058|1|10790|https://www.easy.cl/protector-de-madera-14-galon-cerestain-roble-mate-ceresita-403032/p|Protector de madera 1/4 galón Cerestain roble mate Ceresita|
+PI-059|1|10790|https://www.easy.cl/protector-de-madera-14-galon-cerestain-roble-mate-ceresita-403032/p|Protector de madera 1/4 galón Cerestain roble mate Ceresita|
+PI-061|1|10490|https://www.easy.cl/protector-de-madera-14-galon-cerestain-palo-rosa-mate-ceresita-403033/p|Protector de madera 1/4 galón Cerestain palo rosa mate Ceresita|
+PI-062|1|10790|https://www.easy.cl/protector-de-madera-14-galon-cerestain-roble-mate-ceresita-403032/p|Protector de madera 1/4 galón Cerestain roble mate Ceresita|
+PI-063|1|30450|https://www.easy.cl/protector-de-madera-1-galon-cerestain-alerce-mate-ceresita-403026/p|Protector de madera 1 galón Cerestain alerce mate Ceresita|
+PI-064|1|27790|https://www.easy.cl/barniz-marino-1-galon-alerce-brillante-tricolor-102911/p|Barniz marino 1 galón alerce brillante Tricolor|
+PI-066|1|29990|https://www.easy.cl/barniz-marino-caoba-tajamar-galon-mkin0i9zjj/p|Barniz Marino Caoba Tajamar Galón|
+PI-070|1|23290|https://www.easy.cl/barniz-marino-1-galon-natural-brillante-tricolor-102923/p|Barniz marino 1 galón natural brillante Tricolor|
+PI-072|1|5290|https://www.easy.cl/barniz-marino-roble-1-litro-bmac-mkwvvn53k9/p|Barniz Marino Roble 1 Litro BMAC|
+PI-076|1|55990|https://www.easy.cl/barniz-vitrificante-1-galon-poliuretano-transparente-brillante-sipa-102962/p|Barniz vitrificante 1 galón Poliuretano transparente brillante Sipa|
+PI-077|1|19590|https://www.easy.cl/barniz-vitrificante-14-galon-poliuretano-transparente-brillante-sipa-102963/p|Barniz vitrificante 1/4 galón Poliuretano transparente brillante Sipa|
+PI-079|1|15890|https://www.easy.cl/laca-para-madera-14-galon-transparente-sipa-104153/p|Laca para madera 1/4 galón transparente Sipa|
+PI-080|1|38590|https://www.easy.cl/sellador-madera-1-galon-transparente-sipa-105751/p|Sellador madera 1 galón transparente Sipa|
+PI-081|1|16890|https://www.easy.cl/sellador-madera-14-galon-transparente-sipa-105752/p|Sellador madera 1/4 galón transparente Sipa|
+PI-083|1|32990|https://www.easy.cl/pintura-techo-1-galon-acrizinc-rojo-colonial-satin-sipa-102686/p|Pintura techo 1 galón Acrizinc rojo colonial satín Sipa|
+PI-084|1|32990|https://www.easy.cl/pintura-techo-1-galon-acrizinc-verde-musgo-satin-sipa-102688/p|Pintura techo 1 galón Acrizinc verde musgo satín Sipa|
+PI-085|1|32990|https://www.easy.cl/pintura-techo-1-galon-acrizinc-rojo-colonial-satin-sipa-102686/p|Pintura techo 1 galón Acrizinc rojo colonial satín Sipa|
+PI-088|1|2490|https://www.easy.cl/pintura-en-spray-negro-brillante-450ml-flamingochile-mk9h1sush1/p|Pintura en spray negro brillante 450 ml Flamingochile|
+PI-089|1|2890|https://www.easy.cl/diluyente-sintetico-1-litro-dideval-103290/p|Diluyente sintético 1 litro Dideval|
+PI-090|1|3490|https://www.easy.cl/diluyente-duco-1-litro-pxl400-dideval-103262/p|Diluyente duco 1 litro PXL400 Dideval|
+PI-092|1|2950|https://www.easy.cl/aguarras-1-litro-quimica-universal-1274968/p|Aguarrás 1 litro Química Universal|
+HV-018|1|4990|https://www.easy.cl/set-10-puntas-dobles-para-atornillador-ph2-65-mm-total-mk0mgm2vrv/p|Set 10 puntas dobles para atornillador PH2 65 mm Total|
+HV-026|1|79900|https://www.easy.cl/sierra-sable-te-ap-750-e-750-w-1249489/p|Sierra sable TE-AP 750 E 750 W|
+HV-033|1|99990|https://www.easy.cl/tronzadora-industrial-14-2200w-3800rpm-con-disco-g02-gris-mkit4d9uss/p|Tronzadora industrial 14" 2200 W con disco|
+HV-035|1|69990|https://www.easy.cl/lijadora-roto-orbital-total-tf2061506-450w-lijas-mkare0bw5f/p|Lijadora roto orbital Total TF2061506 450 W + lijas|
+HV-054|1|5490|https://www.easy.cl/llana-lisa-120x280-mm-1450050/p|Llana lisa 120x280 mm|
+HV-055|1|2990|https://www.easy.cl/dado-hexagonal-12-x-9-mm-total-thtst12091-mk03mg440j/p|Dado hexagonal 1/2 x 9 mm Total THTST12091|
+HV-056|1|2990|https://www.easy.cl/dado-hexagonal-12-x-10-mm-total-thtst12101-mkkvesvrxt/p|Dado hexagonal 1/2 x 10 mm Total THTST12101|
+HV-075|1|5290|https://www.easy.cl/fono-samurai-negro-steelpro-1210917/p|Fono Samurai negro Steelpro|

@@ -1,0 +1,412 @@
+# CODIGO|pack|precio_sodimac|id_articulo|nombre
+HM-001|1|55850|110132883|Carretilla acero 60 l
+HM-002|1|17990|119275622|Rueda maciza de carretilla 350x8
+HM-003|1|6990|110152380|Neumático para carretilla
+HM-004|1|2890|110159542|Cámara neumático para carretilla
+HM-006|1|29990|110184090|Picota con mango reforzado
+HM-007|1|9490|155300649|Pala cuadrada metálica con mango en D
+HM-008|1|8789|110151603|Pala punta huevo metal
+HM-009|1|2390|110252250|Pala plástica para limpieza del hogar
+HM-010|1|11990|147385840|Rastrillo estampado 14 dientes Tramontina
+HM-011|1|22990|110237838|Chuzo 1"x1,6 m acero
+HM-012|1|16543|147762314|Escobillón municipal 30 cm con mango
+HM-014|1|14990|110159474|Platacho madera 400x140 mm
+HM-015|12|2990|157414866|Set 12 lápices carpintero bicolor
+HM-016|1|3690|129807391|Balde concretero
+HM-017|1|49990|153687610|Manguera nivel 1/2" transparente 100 m
+HM-018|1|9481|157659581|Tijera cortar lata 10"
+HM-019|1|6220|157666368|Mandril 13 mm con rosca
+HM-020|1|3990|146181168|Set 10 hojas sierra caladora madera
+HM-022|1|39990|110574289|Toldo plegable 3x3 m verde
+HM-023|1|29990|148681409|Mesa plegable rectangular 180 cm
+HM-024|1|80286|143308629|Hidrolavadora eléctrica 1500 W Bauker
+HM-025|1|49990|113221133|Sillón columpio 3 personas
+HM-026|1|89990|156988597|Carretilla compensada 90 l Bauker
+CL-001|1|55490|110275915|Clavo corriente 2" caja 25 kg Inchalam
+CL-008|1|12318|139604990|Alambre galvanizado N° 18, 1 kg
+FG-002|1|19251|151422998|Concertina rollo 300 mm 10 m
+FG-003|1|3890|155522085|Cinta fibra de vidrio juntas yeso cartón 45 m
+FG-006|50|34990|151872016|Pack 50 sacos vacíos 40 kg
+FG-007|1|189990|110249724|Motobomba a gasolina 1,5" 2,4 HP
+FG-009|1|7780|155423845|Celosía de ventilación aluminio 30x30 cm
+FG-010|1|10990|139684253|Tizador 30 m Stanley
+SA-003|1|6990|128943601|Espuma expansiva 500 ml
+SA-004|1|3990|110325337|Adhesivo instantáneo La Gotita 2 ml
+SE-001|1|4890|110280905|Buzo blanco desechable
+SE-002|1|24990|153598509|Chaleco geólogo naranjo
+SE-004|1|6690|110317115|Protector auditivo de cintillo
+PV-003|1|39190|120976319|Puerta HDF 2 paneles prepintada blanca
+PV-004|1|38990|110276625|Ventana aluminio corredera 100x100 cm
+PV-006|1|34990|110295552|Ventana aluminio celosía 46x55 cm
+PV-007|1|54990|110292171|Ventana PVC 100x100 cm corredera blanca
+PV-008|1|82990|110314864|Ventana PVC 121x100 cm corredera blanca
+MO-002|1|1290|110323321|Moldura rodón pino finger 20 mm 2,4 m
+MT-001|1|16790|110314071|Terciado estructural pino 9 mm 122x244
+MT-002|1|18850|110284022|Terciado estructural pino 12 mm 122x244
+MT-003|1|19450|110278663|Terciado estructural pino 15 mm 122x244
+MT-005|1|18990|110287405|Terciado ranurado 9 mm 122x244
+MT-006|1|23250|110316282|Terciado ranurado 12 mm 122x244
+MT-008|1|13790|110328263|OSB estructural 9,5 mm 122x244
+MT-010|1|7100|110303505|Volcanita borde rebajado 10 mm 120x240
+MT-014|1|36050|110321744|Fibrocemento Simplísima 6 mm 120x240
+MT-018|1|1950|110315134|Pino dimensionado verde 2x2 3,2 m
+MT-019|1|3990|110326673|Pino seco cepillado 2x3 3,2 m
+PA-019|1|20990|110297394|Ángulo laminado 50x50x3 mm 6 m
+PA-020|1|13990|110289789|Ángulo laminado 30x30x3 mm 6 m
+PA-021|1|5490|110295473|Ángulo plegado 30x30x2 mm 6 m
+PA-022|1|3990|110322428|Ángulo plegado 20x20x2 mm 6 m
+PA-023|1|5990|110306574|Ángulo plegado 20x20x3 mm 6 m
+PA-025|1|20690|110284072|Costanera 80x40x15x2 mm 6 m
+PA-026|1|35090|110323616|Costanera 80x40x15x3 mm 6 m
+BP-002|2|1890|110316982|Pomel con golilla 3/8" (2 unidades)
+CE-001|1|52990|110319798|Cerradura eléctrica de sobreponer para reja
+CE-006|1|7690|110292319|Manilla con placa negro 7"
+CE-008|4|6990|157954343|Pack 4 porta candado
+CE-009|1|6290|110329855|Alcayata plana fierro 6"
+SO-001|1|8115|140907970|Soldadura 6011 3/32 (kg)
+DL-002|25|5890|149897213|25 pliegos lija 230x280 mm
+DL-003|25|7790|153853893|25 pliegos lija al agua 230x280 mm
+DL-004|25|5590|149897171|25 pliegos lija 230x280 mm grano 150
+DL-005|1|7890|159130637|Plato soporte lija velcro 115 mm
+AP-001|1|2046|110233533|Brocha 1"
+AP-002|1|12322|146598381|Rodillo chiporro natural 18 cm
+AP-003|1|2266|110251786|Rodillo mini 5 cm
+EF-006|1|1090|110233296|Salida estanque PVC 20 mm x 1/2"
+LB-004|1|3390|110282861|Solerilla canto redondo 100x20x6 cm
+LB-007|1|390|110278356|Ladrillo fiscal especial
+LB-009|1|390|110282267|Adocreto recto gris 20x10x6 cm
+PY-004|1|5850|110322655|Yeso Súper Volcán saco 25 kg
+PY-005|1|8411|147767411|Sika 3 acelerante 950 ml
+TA-014|1|4990|121584201|Perfil de término policarbonato 2,9 m
+TA-018|1|10590|110319543|Plancha policarbonato ondulada bronce 0,5 mm 81x300 cm|es de 3 m y la nuestra de 2,5 m
+TA-019|1|12846|110286499|Plancha fibra de vidrio 5V 0,5 mm 90x250 cm
+TA-021|1|12790|110281296|Caballete hojalata 0,40 mm x 3 m
+TA-023|1|6990|123827175|Fieltro asfáltico liso 10/16 rollo 16 m²
+TA-027|1|52850|110313237|Lana aislante poliéster Fisiterm 55 mm 2,40x15 m
+TA-028|1|52390|110309491|Lana de vidrio 40 mm 1,2x24 m rollo
+FM-002|1|25950|110304168|Cerco metálico 3G galvanizado 1,85x5 m
+FM-003|1|21850|110327948|Malla Acma C-92 2,6x5 m
+FM-005|1|74028|110290302|Malla Ecosol 1,80x25 m Inchalam
+FM-007|1|49352|110317845|Malla Ecosol 1,20x25 m Inchalam
+FM-009|1|2920|111330867|Fierro A63 8 mm 6 m
+FM-010|1|4050|110552431|Fierro A63 10 mm 6 m
+FM-011|1|6070|110552433|Fierro A63 12 mm 6 m
+FM-012|1|4290|110311305|Escalerilla acero 5 m
+FM-015|1|68590|110326951|Alambre púas Motto #16 x 500 m Inchalam
+EL-004|1|2490|110274662|Interruptor simple 9/12 10 A blanco Bticino
+EL-005|1|2290|110250805|Interruptor simple 9/12 16 A Genesis dorado
+EL-009|1|1990|110237399|Calota 1 puesto sistema DIN blanca
+EL-010|1|1390|110251286|Portalámpara plástico bornera blanco
+EL-011|1|2890|146396257|Portalámpara plafón E27 blanco
+EL-014|50|4090|110216570|Set 50 abrazaderas metálicas 16 mm
+EL-017|1|1490|110230488|Enchufe macho volante 2P negro
+EL-018|1|1990|110264134|Enchufe macho volante 2P+T negro
+EL-019|1|16670|150952170|Medidor electrónico monofásico 10-50 A
+EL-028|1|4513|120658471|Tubo conduit 40 mm x 6 m
+EL-032|1|171|120406157|Curva conduit PVC 16 mm
+EL-033|1|190|120406092|Curva conduit PVC 20 mm
+EL-034|1|285|120406187|Curva conduit PVC 25 mm
+EL-036|1|114|120406293|Copla conduit PVC 20 mm
+EL-039|1|181|120406237|Salida caja conduit PVC 20 mm
+EL-041|1|1060|110263236|Canaleta PVC 20x10 mm 2 m
+EL-042|1|2290|110241987|Canaleta PVC 40x16 mm 2 m
+EL-054|1|50496|110230149|Alambre NYA 1x2,5 mm² verde 100 m|es NYA 2,5 mm², parecido pero no igual al THN 14
+EL-058|1|2190|130122256|Cable libre de halógenos RZ1-K 3x1,5 mm² (metro)|cable libre de halógenos, de mayor costo
+EL-060|1|2869|130122147|Cable libre de halógenos RZ1-K 3x2,5 mm² (metro)|cable libre de halógenos, de mayor costo
+EL-062|1|1401|140153859|Regleta de conexión 4 mm 12 bornes
+EL-064|1|1990|110251470|Conector barra 5/8"
+GB-006|1|1490|110221123|Terminal bronce SO/HI 1/2"
+GB-010|1|1390|110272044|Tee cobre SO 1/2"
+GB-012|1|2490|110235896|Tee cobre SO 3/4"
+GB-013|1|2490|110269812|Tee cobre SO 3/4" x 3/4" x 1/2"
+GB-014|1|990|110245390|Codo cobre SO 1/2"
+GB-017|1|2190|110221487|Codo cobre SO 3/4"
+GB-023|1|330|110271878|Tapa gorro cobre SO 1/2"
+GB-024|1|790|110259243|Tapa gorro cobre SO 3/4"
+GB-033|1|1890|110267668|Copla reducción cobre SO 3/4" x 1/2"
+GB-034|1|450|110252052|Copla cobre SO 1/2"
+GB-035|1|1090|110243683|Copla cobre SO 3/4"
+GB-042|1|2690|150397736|Adhesivo instantáneo La Gotita 2 ml
+GB-043|1|690|136763010|Cinta teflón agua 1/2" 10 m
+GB-044|1|2190|110291361|Teflón para gas 1/2" 10 m
+GB-048|1|3840|110273674|Soldadura 50% estaño con pasta 1 m
+GB-049|1|1378|110252609|Pasta para soldar 50 g
+GB-052|1|41290|145595027|Soplete PV700 Providus
+GB-053|1|4490|138130651|Gas propano-butano 227 g
+GB-060|1|6990|157650027|Desagüe lavamanos metal con rebalse 1 1/4"
+GB-061|1|6164|143163301|Tubo flexible elongable 1 1/2" x 1 1/4"
+GB-062|1|9990|129650816|Sifón lavaplatos Loa entrada 1 1/2" y 1 1/4"
+GB-063|1|6790|121235770|Desagüe lavaplatos plástico 1 1/2"
+GB-065|1|6990|121235764|Desagüe tina plástico 1 1/2" con rebalse
+GB-066|1|1890|110221489|Rejilla pileta PVC redonda 15 cm
+GB-067|1|2990|110259084|Sello de cera antifugas para inodoro
+GB-068|1|8990|152392562|Manguito flexible WC 110 mm excéntrico
+GB-070|1|8350|115975241|Kit instalación completo para WC
+GB-071|1|3246|112701590|Pernos anclaje para WC
+GB-079|1|10990|128731784|Monomando lavatorio
+GB-080|1|31990|129571518|Monomando lavaplatos extensible
+GB-081|1|29290|127111906|Monomando ducha
+GB-082|1|9832|110294925|Flexible gas 1/2" HI-HI 60 cm
+GB-083|1|5590|113359424|Flexible agua 1/2" HI-HE 25 cm
+GB-084|1|12068|110277909|Regulador de gas licuado para balón hasta 15 kg
+GB-088|1|2990|110267485|Llave de jardín 1/2" metal
+GB-090|1|5350|110267374|Llave de paso 1/2" SO bronce
+GB-091|1|15990|143676426|Llave de paso campana cromada 1/2" SO
+GB-092|1|19490|143492851|Llave de paso campana cromada 3/4" SO
+GB-094|1|5790|110267527|Válvula de bola 3/4" HI metal
+GB-097|1|1990|127889813|Válvula de bola PVC 3/4" compacta
+GB-099|1|3690|151696977|Manilla palanca metálica estanque WC
+GB-100|1|1490|128356799|Flapper para estanque WC con cadena metálica
+GB-101|1|14990|110229085|Unión Storz cola larga 2"
+GB-102|1|10990|110251531|Tuerca Storz HI 2"
+GB-106|1|350|110234688|Unión doble polietileno 3/4" negra
+GB-108|1|990|110165610|Conector a la llave 1/2"-3/4"
+GB-109|1|21990|143655295|Controlador electrónico de presión para bombas
+PS-001|1|11810|133399676|Tubo sanitario PVC gris 40 mm x 6 m
+PS-002|1|15002|133399688|Tubo sanitario PVC gris 50 mm x 6 m
+PS-003|1|22982|133399707|Tubo sanitario PVC gris 75 mm x 6 m
+PS-004|1|19950|135520693|Tubo PVC 110 mm x 6 m
+PS-006|1|1990|110236140|Tee PVC-S cementar 50 mm
+PS-009|1|4400|110220121|Tee registro PVC-S cementar 110 mm
+PS-010|1|1490|110261456|Tee reducción PVC-S 50x40 mm
+PS-011|1|1520|110236214|Tee reducción PVC-S 75x40 mm
+PS-013|1|2490|110261580|Tee reducción PVC-S 110x40 mm
+PS-014|1|3190|110246093|Tee reducción PVC-S 110x50 mm
+PS-015|1|2990|110262139|Tee reducción PVC-S 110x75 mm
+PS-016|1|1554|110244384|Vee PVC-S 40 mm
+PS-017|1|1800|110233623|Vee PVC-S 50 mm
+PS-018|1|4490|110266512|Vee PVC-S 110 mm
+PS-020|1|4099|110259480|Vee reducción PVC-S 110x50 mm
+PS-021|1|5859|110232016|Vee reducción PVC-S 110x75 mm
+PS-022|1|290|110272644|Codo PVC-S 40 mm
+PS-023|1|527|110261920|Codo PVC-S 50 mm
+PS-024|1|925|110221403|Codo PVC-S 75 mm
+PS-025|1|1550|110267351|Codo PVC-S 110 mm
+PS-029|1|2590|145688127|Curva PVC sanitario gris 110 mm
+PS-030|1|890|110261915|Copla PVC-S 40 mm
+PS-033|1|1790|110241115|Copla PVC-S 110 mm
+PS-034|1|2390|145690549|Reducción PVC sanitario 110x75 mm
+PS-035|1|1353|110262733|Reducción PVC-S 75x50 mm
+PS-036|1|990|110266757|Reducción PVC-S 50x40 mm
+PS-037|1|2290|110226383|Reducción PVC-S 110x50 mm
+PS-038|1|1890|110245448|Tapa PVC-S 110 mm
+PS-039|1|1590|110260222|Tapa PVC-S 75 mm
+PS-041|1|1190|110227770|Tapa PVC-S 40 mm
+PS-042|1|1990|110258868|Abrazadera PVC-S 110 mm
+PS-043|1|1290|110260312|Abrazadera PVC-S 75 mm
+PS-044|1|850|110244274|Abrazadera PVC-S 50 mm
+CB-006|1|1186|110282350|Gancho fijación canaleta
+CB-010|1|923|110317327|Abrazadera tubo bajada aguas lluvias
+CB-012|1|12990|110316461|Canaleta de lluvia 4 m Duratec Vinilit
+CB-014|1|923|110285599|Gancho fijación invisible para canaleta
+CB-016|1|4284|110320762|Bajada de agua lluvia blanca
+CB-017|1|1252|110300140|Unión canaleta aguas lluvias
+CB-020|1|2768|110326138|Codo 67,5° para tubo bajada aguas lluvias
+CB-021|1|923|110301610|Abrazadera tubo bajada a muro
+PH-001|1|3454|110312403|Tubo PVC presión PN-16 20 mm x 6 m Vinilit
+PH-002|1|3936|110279330|Tubo PVC presión PN-12,5 25 mm x 6 m Vinilit
+PH-003|1|5465|110283444|Tubo PVC presión PN-10 32 mm x 6 m Vinilit
+PH-006|1|150|110220218|Terminal PVC-P cementar/HE 20 mm x 1/2"
+PH-012|1|1340|110244406|Terminal PVC-P cementar/HI 40 mm x 1 1/4"
+PH-013|1|1250|110250147|Terminal PVC-P cementar/HE 40 mm x 1 1/4"
+PH-014|1|2190|110267475|Terminal PVC-P cementar/HI 50 mm x 1 1/2"
+PH-017|1|170|110249803|Copla PVC-P cementar 25 mm
+PH-019|1|990|110260173|Copla PVC-P cementar 32 mm
+PH-020|1|1390|110244224|Copla PVC-P cementar 50 mm
+PH-023|1|1440|110242727|Tee PVC-P cementar 32 mm
+PH-024|1|1729|110238336|Tee PVC-P cementar 40 mm
+PH-025|1|2213|110248718|Tee PVC-P cementar 50 mm
+PH-029|1|870|110245505|Codo 90° PVC-P cementar/HI 25 mm x 1/2"
+PH-031|1|1109|110220937|Codo 90° PVC-P cementar/HI 32 mm x 3/4"
+PH-032|1|1270|110256275|Codo 90° PVC-P cementar/HI 32 mm x 1"
+PH-035|1|790|110267616|Codo 90° PVC-P cementar 50 mm
+PH-037|1|2990|110244639|Curva 90° PVC-P cementar 32 mm
+PH-041|1|890|110234432|Buje reducción larga PVC-P 40x20 mm
+PH-042|1|990|110220736|Buje reducción larga PVC-P 40x25 mm
+PH-043|1|1690|110219732|Buje reducción larga PVC-P 50x32 mm
+PH-044|1|990|110234619|Buje reducción corta PVC-P 40x32 mm
+PH-046|6|4390|158729023|Pack 6 bujes reducción corto PVC 32x20 mm
+PH-047|10|3590|158757850|Pack 10 bujes reducción corto PVC 25x20 mm
+PH-053|1|990|110236700|Niple PVC-P HE/HE 1/2"
+PH-055|1|2990|153537108|Válvula de bola 25 mm PVC hidráulico
+PH-056|1|4990|153537432|Válvula de bola 40 mm PVC hidráulico
+PH-058|1|5290|110228545|Válvula de bola 20 mm PVC
+PH-061|1|3490|110248477|Unión americana PVC-P cementar 25 mm
+PH-062|1|4990|110235922|Unión americana PVC-P cementar 32 mm
+PH-063|1|5490|110234264|Unión americana PVC-P cementar 40 mm
+PH-065|1|2990|110219851|Salida estanque PVC-P 32 mm x 1"
+PH-066|1|3990|110246026|Salida estanque PVC-P 40 mm x 1 1/4"
+PH-067|1|5690|110236474|Salida estanque PVC-P 50 mm x 1 1/2"
+PP-001|1|3792|110391289|Tubo PPR 20 mm PN16 x 3 m
+PP-002|1|4990|145746149|Tubo PPR 25 mm PN16 x 3 m
+PP-003|1|7590|110391401|Tubo PPR 32 mm PN16 x 3 m
+PP-005|1|2490|145746125|Terminal HE PPR 20 mm x 3/4"
+PP-022|1|238|145974731|Copla PPR 25 mm
+PP-023|1|329|145973765|Copla PPR 32 mm
+PP-026|1|339|145974737|Tee PPR 20 mm
+PP-028|1|890|145975365|Tee PPR 32 mm
+PP-041|20|16490|159128766|Pack 20 pasatubo puente PPR 20 mm
+PP-042|1|43990|141205806|Termofusor PPR 1000 W 20-63 mm
+PR-007|10|5990|152519599|Pack 10 terminales HE 1/2" plansa
+PR-017|1|2060|110248765|Tee polietileno 1 1/2" negra
+PR-020|1|760|110270617|Tee reducción polietileno 1" x 3/4"
+PR-022|1|990|110220443|Codo polietileno 3/4" negro
+PR-024|1|1590|110267859|Codo polietileno 1 1/2" negro
+PR-028|3|490|110220505|Unión doble polietileno 1/2" (pack 3)
+PR-029|1|350|110234688|Unión doble polietileno 3/4" negra
+PR-042|1|2850|110284378|Moldura poliestireno extruido 35x35 mm 2 m
+PR-043|1|3950|110305821|Moldura poliestireno extruido 50x50 mm 2 m
+HE-004|1|95990|110028666|Sierra caladora eléctrica 650 W
+HE-005|1|179990|117073004|Rotomartillo Makita HR2230 22 mm 710 W
+HE-007|1|189990|151207349|Taladro percutor inalámbrico Makita 18 V DHP453
+HE-012|1|45990|110072040|Lijadora roto orbital eléctrica 350 W Bauker
+HE-015|1|39493|110037237|Sierra circular 7 1/4" 1400 W Black+Decker
+PI-002|1|34590|110245598|Esmalte sintético Cereluxe Aquatech 1 gal negro
+PI-003|1|34590|110259978|Esmalte sintético Ceresita 1 gal amarillo limón
+PI-004|1|34590|110250538|Esmalte sintético Ceresita 1 gal azul
+PI-005|1|34590|110221091|Esmalte sintético Ceresita 1 gal rojo bermellón
+PI-006|1|34590|110258350|Esmalte sintético Ceresita 1 gal azul
+PI-007|1|27990|143985042|Esmalte sintético café moro galón BMAC
+PI-010|1|14352|143111499|Esmalte sintético Soquina azul pacífico 1/4 gal
+PI-011|1|9980|143985176|Esmalte sintético blanco 1 litro BMAC
+PI-014|1|40055|143098092|Óleo constructor Soquina negro 1 gal
+PI-017|1|36990|148587726|Óleo constructor Soquina calipso 1 gal
+PI-019|1|35990|142862897|Óleo constructor Soquina blanco 1 gal
+PI-022|1|11897|145093598|Óleo profesional Tricolor café moro 1/4 gal
+PI-023|1|12038|146536454|Óleo constructor Soquina gris perla 1/4 gal
+PI-024|1|30861|110227403|Óleo brillante Sipa 1 gal blanco
+PI-025|1|59990|143985012|Esmalte al agua blanco semibrillo tineta BMAC
+PI-030|1|19690|143985018|Esmalte al agua damasco galón BMAC
+PI-039|1|34990|110240778|Esmalte al agua pieza y fachada Ceresita 1 gal
+PI-040|1|40990|110258239|Esmalte al agua Rust-Oleum 1 gal blanco
+PI-041|1|25490|110227203|Anticorrosivo estructural Ceresita 1 gal verde
+PI-043|1|25490|110244204|Anticorrosivo estructural Ceresita 1 gal rojo
+PI-044|1|25490|110221086|Anticorrosivo estructural Ceresita 1 gal negro
+PI-045|1|5590|143985174|Anticorrosivo rojo 1 litro BMAC
+PI-047|1|5590|143985172|Anticorrosivo negro 1 litro BMAC
+PI-048|1|14990|143984984|Anticorrosivo rojo galón BMAC
+PI-050|1|32990|137210917|Anticorrosivo Dideval 1 gal gris
+PI-052|1|19990|133007684|Hammerite directo sobre óxido 0,8 l negro
+PI-053|1|30450|110257399|Cerestain mate 1 gal encina
+PI-054|1|30450|110232112|Cerestain mate 1 gal castaño
+PI-056|1|30450|110269676|Cerestain mate 1 gal natural
+PI-065|1|42110|127144166|Barniz Soquina galón ladrillo
+PI-067|1|21990|143113031|Barniz marino Topex 1 gal maple
+PI-068|1|47990|110221115|Barniz para madera Chilcorrofin 1 gal roble claro
+PI-069|1|41990|140087468|Barniz poliuretano Kolor 1 gal roble oscuro
+PI-071|1|7690|143113021|Barniz marino Topex 1/4 gal caoba
+PI-073|1|7490|140088146|Barniz marino Kolor 1/4 gal roble claro
+PI-074|1|7690|143113029|Barniz marino Topex 1/4 gal alerce
+PI-075|1|19990|143119751|Barniz marino Topex 1 gal natural
+PI-078|1|31990|110259417|Laca para madera Sipa 1 gal
+PI-086|1|42900|114202543|Acrizinc Sipa negro galón
+PI-091|1|14750|110262711|Aguarrás mineral 5 l
+HV-002|1|7890|158967158|Grata copa cónica 3" acero ondulado
+HV-006|1|10356|143227315|Llave allen juego 9 piezas 1,5-10 mm Ingco
+HV-009|1|3190|128110083|Candado 40 mm
+HV-011|1|2990|147117106|Regla de aluminio 30 cm Total
+HV-012|1|24990|151213707|Napoleón industrial 24"
+HV-014|1|6290|151928769|Set 10 puntas Phillips dobles PH2
+HV-015|1|8590|153599455|Set 10 puntas Phillips PH2
+HV-016|1|2990|148685960|Set 2 puntas PH2 25 mm
+HV-017|1|3330|146129591|Set 2 puntas PH2 50 mm
+HV-019|1|6990|148685981|Set 2 puntas PH2 150 mm
+HV-020|1|5990|148685810|Set 2 puntas PH2 100 mm
+HV-021|2|3490|130607225|Set 2 hojas de sierra 12" bimetal
+HV-029|1|116991|110274089|Sierra mármol eléctrica 1400 W
+HV-036|1|99990|154856099|Cepillo eléctrico 1050 W Total
+HV-038|1|33500|146642725|Control automático de bomba Total
+HV-039|1|289990|110059188|Generador a gasolina partida manual 3000 W
+HV-040|1|137550|140986565|Compresor de aire 24 l 2 HP
+HV-042|1|29980|157055035|Fresadora router 500 W
+HV-043|1|86990|110541727|Rotomartillo eléctrico 1050 W
+HV-045|1|49990|154856585|Pistola de pintar con base 550 W Total
+HV-047|1|280900|151840230|Motosierra a gasolina 46 cc espada 18" Ingco
+HV-050|1|7430|157664013|Serrucho 20" mango plástico
+HV-051|1|8030|157664019|Serrucho 22" mango plástico
+HV-052|1|7406|158456935|Serrucho de poda 13"
+HV-053|1|14990|110384880|Serrucho costilla 12" Stanley
+HV-057|1|2933|156031904|Dado 13 mm 1/2"
+HV-058|1|2690|110033647|Dado 1/2" x 15 mm
+HV-059|1|2990|159462968|Dado hexagonal 1/2" 17 mm Total
+HV-060|1|3696|110059019|Dado 1/2" x 18 mm
+HV-061|1|5891|157729102|Alicate universal 7"
+HV-063|1|11926|110272507|Alicate de punta 6"
+HV-064|1|22790|153407331|Combo octogonal 10 lb mango fibra
+HV-066|1|3990|158599301|Martillo carpintero 8 oz mango fibra de vidrio
+HV-069|1|8473|157884597|Engrapadora 4-14 mm
+HV-071|1|1026990|116192205|Generador 8 kVA TG8000 partida manual
+HV-073|1|32990|110329647|Máscara para soldar fotosensible Bauker
+HV-074|1|9690|142844689|Lentes para soldar de oscurecimiento automático
+AR-007|1|5690|110309884|Cemento Polpaico saco 25 kg
+HE-001|1|130790|110059260|Sierra circular eléctrica Makita 7 1/4" 1800 W
+HE-008|1|59990|148885259|Cepillo eléctrico 710 W Black+Decker
+HE-010|1|139990|150891369|Taladro percutor atornillador Bosch GSB 18V-50 + batería + cargador
+HE-011|1|17990|158289773|Atornillador inalámbrico 4 V Total
+HE-013|1|79990|110044304|Atornillador eléctrico 600 W Bauker
+HV-001|1|4390|153650521|Grata de copa trenzada 3" para esmeril
+HV-003|1|1990|154900781|Grata copa para taladro 75 mm Total TAC33031
+HV-004|1|2241|146638919|Grapas 8x12 mm caja 1000 Total THT3982
+HV-007|1|1594|147722149|Disco corte metal 4 1/2" 1 mm
+HV-022|1|26561|120476430|Taladro eléctrico 450 W Total TD4506
+HV-024|1|30990|147011790|Taladro percutor 13 mm 680 W Total
+HV-025|1|109990|154888888|Taladro inalámbrico 20 V + 2 baterías y cargador Total
+HV-027|1|24990|155374094|Sierra caladora 400 W Wadfow
+HV-028|1|71300|133071496|Sierra caladora 800 W Total
+HV-031|1|51290|110041334|Sierra circular 7 1/4" 1600 W Stanley
+HV-032|1|94990|147870094|Sierra ingleteadora 1400 W con láser
+HV-034|1|47990|156809443|Lijadora orbital eléctrica 240 W Stanley
+HV-041|1|90235|117078891|Fresadora router 1600 W Total TR111216
+HV-048|1|290500|138046037|Motosierra bencinera 62 cc 24" Ingco
+HV-049|1|4500|122892352|Serrucho carpintero 16" Total
+HV-062|1|7803|139994326|Alicate universal 8" Ingco
+HV-065|1|9549|156009119|Combo mango madera 1 kg
+HV-067|1|17100|157415996|Nivel de aluminio 100 cm Total
+HV-068|1|2239|122899119|Destornillador probador de corriente Total THT291908
+HV-070|1|3690|143990843|Alicate de presión 10"
+HV-072|1|1290|140763801|Lente de seguridad claro
+SE-003|1|10990|110330263|Overol poplin con cinta
+SE-006|1|1890|154500859|Guante cabritilla de cuero
+SE-007|1|1690|148350814|Guante de cuero
+SA-001|1|10550|121327090|Sikaflex 11FC café 300 ml
+SA-002|1|7990|128576701|Adhesivo No Más Clavos 142 g
+CL-005|1|2961|110298380|Alambre recocido #14, 1 kg Inchalam
+LB-002|1|1750|110307407|Bloque liso gris 14x19x39 cm
+LB-003|1|1990|110286317|Bloque liso gris 19x19x39 cm
+TA-002|1|7390|110287892|Plancha zinc acanalada 0,35 mm 85x250 cm gris
+TA-004|1|10690|110272625|Plancha zinc acanalada 0,35 mm 85x366 cm gris
+TA-012|1|14250|110297705|Policarbonato alveolar 4 mm 105x290 cm bronce
+TA-016|1|17156|110311107|Policarbonato ondulado 0,7 mm 81x300 cm transparente|es de 0,7 mm y el nuestro de 0,5 mm
+TA-024|1|46990|158621478|Fieltro asfáltico crepado 15 libras rollo 40 m²
+TA-026|1|31290|116394483|Membrana hidrófuga respirable 40 m² Volcan
+MT-004|1|22450|110299679|Terciado estructural pino 18 mm 122x244
+MT-017|1|1490|110293511|Pino tapa canteada 1x4 3,2 m
+PA-001|1|58490|110287218|Perfil cuadrado acero 100x100x3 mm 6 m
+PA-002|1|16390|110282729|Perfil cuadrado acero 50x50x1,5 mm 6 m
+PA-003|1|24090|110298597|Perfil cuadrado acero 40x40x3 mm 6 m
+PA-004|1|11690|110303186|Perfil cuadrado acero 30x30x2 mm 6 m
+PA-005|1|10490|110276609|Perfil cuadrado acero 30x30x1,5 mm 6 m
+PA-007|1|6790|110277627|Perfil cuadrado acero 20x20x1,5 mm 6 m
+PA-008|1|4890|110292872|Perfil cuadrado acero 15x15x1,5 mm 6 m
+PA-009|1|8790|110289962|Perfil rectangular acero 30x20x2 mm 6 m
+PA-010|1|8690|110323035|Perfil rectangular acero 30x20x1,5 mm 6 m
+PA-011|1|11790|110291308|Perfil rectangular acero 40x20x2 mm 6 m
+PA-012|1|21790|110307442|Perfil rectangular acero 70x30x2 mm 6 m
+PA-014|1|68390|110293745|Perfil rectangular acero 150x50x3 mm 6 m
+PA-016|1|11590|110292210|Perfil rectangular acero 40x30x1,5 mm 6 m
+PA-027|1|9290|110369977|Fierro barra plana 3x50 mm 6 m
+ME-005|1|8890|110277318|Omega acero galvanizado 38x35x0,85 mm 6 m
+GB-045|1|4150|110298445|Adhesivo tradicional para PVC 240 cc Vinilit
+GB-046|1|1868|110312756|Adhesivo para PVC 60 cc Vinilit
+GB-047|1|7482|110272477|Soldadura 95% estaño 1 m
+MO-004|1|3050|110323246|Moldura media caña pino finger 20 mm 3 m
+EL-043|1|31714|145643912|Cable flexible H07Z1-K 1x1,5 mm² 100 m Madeco
+EL-044|1|31714|145643912|Cable flexible H07Z1-K 1x1,5 mm² 100 m Madeco
+EL-045|1|31714|145643912|Cable flexible H07Z1-K 1x1,5 mm² 100 m Madeco
+EL-046|1|50804|145644053|Cable flexible H07Z1-K 1x2,5 mm² 100 m blanco Madeco
+EL-047|1|50804|145644066|Cable flexible H07Z1-K 1x2,5 mm² 100 m rojo Madeco
+EL-048|1|50804|145644128|Cable flexible H07Z1-K 1x2,5 mm² 100 m verde Madeco
+MO-005|1|3390|110309412|Guardapolvo pino finger 14 mm 7x300 cm
+MO-006|1|2490|110292556|Pilastra pino finger 12 mm 4,3x300 cm
+MO-008|1|6990|120272256|Moldura esquinero pino finger 30 mm 3 m
+PV-005|1|47990|110289278|Ventana aluminio 121x100 cm corredera

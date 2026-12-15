@@ -1,0 +1,187 @@
+# Inventario: puntos a revisar
+
+Generado al cargar el Excel en la app. Ninguno impide usarla: se corrigen desde la ficha de cada producto con **Editar**.
+
+## Sin precio (4)
+
+- Fila 41 (CL-006): «Alambre recocido 18 (1kilo) » no tiene precio.
+- Fila 150 (PA-015): «Tubo rectangular 40 x 30 x 2 mm» no tiene precio.
+- Fila 151 (PA-016): «Tubo rectangular 40 x 30 X1.5 mm» no tiene precio.
+- Fila 235 (LB-003): «Bloque liso gris 19 x 20 x 40» no tiene precio.
+
+## Unidad de los áridos (6)
+
+- Fila 919 (AR-001): «Arena» dice M2; se cargó como m³.
+- Fila 920 (AR-002): «Grava» dice M2; se cargó como m³.
+- Fila 921 (AR-003): «Gravilla» dice M2; se cargó como m³.
+- Fila 922 (AR-004): «Revuelto» dice M2; se cargó como m³.
+- Fila 923 (AR-005): «Base estabilizada» dice M2; se cargó como m³.
+- Fila 924 (AR-006): «Bolón» dice M2; se cargó como m³.
+
+## Productos repetidos (¿marcas distintas?) (3)
+
+- Repetido: «Motobomba combustión gasolina » aparece 2 veces: FG-007 (187.425), FG-008 (382.613). ¿Son marcas distintas?
+- Repetido: «Cerestein (litro) Natural» aparece 2 veces: PI-059 (5.926), PI-062 (3.962). ¿Son marcas distintas?
+- Repetido: «Acrizinc galón Rojo colonial» aparece 2 veces: PI-083 (21.366), PI-085 (21.366). ¿Son marcas distintas?
+
+## Stock × precio no calza con el TOTAL del Excel (puede estar mal el stock o el precio) (158)
+
+- Fila 94 (PV-007): «Ventana corredera PVC blanca 100X100»: stock 9 × precio 43742 = 393.678, pero el Excel dice TOTAL 437.422.
+- Fila 95 (PV-008): «Ventana corredera PVC blanca 121X100»: stock 8 × precio 48609 = 388.872, pero el Excel dice TOTAL 486.086.
+- Fila 117 (MT-009): «Masisa Ecoplac 8mm»: stock 23 × precio 7200 = 165.600, pero el Excel dice TOTAL 727.200.
+- Fila 337 (EL-020): «Conduit 16mm 3mts.»: stock 50 × precio 416 = 20.800, pero el Excel dice TOTAL 9.568.
+- Fila 339 (EL-022): «Tubo corrugado Duflex 16mm 25 mts»: stock 15 × precio 5946 = 89.190, pero el Excel dice TOTAL 148.650.
+- Fila 342 (EL-025): «Conduit 20mm 6mts.»: stock 9 × precio 1261 = 11.349, pero el Excel dice TOTAL 228.151.
+- Fila 343 (EL-026): «Conduit 25mm 6mts.»: stock 11 × precio 1471 = 16.181, pero el Excel dice TOTAL 207.341.
+- Fila 344 (EL-027): «Conduit 32mm 6mts.»: stock 81 × precio 1891 = 153.171, pero el Excel dice TOTAL 168.299.
+- Fila 346 (EL-029): «Codos conduit 16mm»: stock 20 × precio 103 = 2.060, pero el Excel dice TOTAL 2.266.
+- Fila 347 (EL-030): «Codos conduit 20mm»: stock 40 × precio 150 = 6.000, pero el Excel dice TOTAL 8.850.
+- Fila 348 (EL-031): «Codos conduit 25mm»: stock 25 × precio 160 = 4.000, pero el Excel dice TOTAL 5.600.
+- Fila 349 (EL-032): «Curva conduit 16mm»: stock 80 × precio 103 = 8.240, pero el Excel dice TOTAL 18.643.
+- Fila 353 (EL-035): «Copla conduit 16mm»: stock 200 × precio 105 = 21.000, pero el Excel dice TOTAL 18.585.
+- Fila 354 (EL-036): «Copla conduit 20mm»: stock 20 × precio 105 = 2.100, pero el Excel dice TOTAL 5.775.
+- Fila 355 (EL-037): «Copla conduit 25mm»: stock 15 × precio 105 = 1.575, pero el Excel dice TOTAL 4.200.
+- Fila 362 (EL-043): «Pelillo 1.5 blanco 100mts.»: stock 8 × precio 15967 = 127.736, pero el Excel dice TOTAL 95.802.
+- Fila 363 (EL-044): «Pelillo 1.5 verde 100mts.»: stock 3 × precio 15967 = 47.901, pero el Excel dice TOTAL 79.835.
+- Fila 364 (EL-045): «Pelillo 1.5 rojo 100mts.»: stock 4 × precio 15967 = 63.868, pero el Excel dice TOTAL 79.835.
+- Fila 366 (EL-047): «Pelillo 2.5 rojo 100mts.»: stock 11 × precio 24790 = 272.690, pero el Excel dice TOTAL 123.950.
+- Fila 367 (EL-048): «Pelillo 2.5 verde 100mts.»: stock 10 × precio 24790 = 247.900, pero el Excel dice TOTAL 99.160.
+- Fila 372 (EL-053): «Pelillo THN 212 verde 100mts.»: stock 2 × precio 33614 = 67.228, pero el Excel dice TOTAL 33.614.
+- Fila 385 (GB-004): «Aislante p/ cañería negra 5/8 x 9»: stock 36 × precio 998 = 35.928, pero el Excel dice TOTAL 39.920.
+- Fila 393 (GB-012): «Tee cobre S/S 3/4"»: stock 76 × precio 1800 = 136.800, pero el Excel dice TOTAL 758.
+- Fila 394 (GB-013): «Tee cobre SS 3/4" x 1/2"»: stock 29 × precio 1600 = 46.400, pero el Excel dice TOTAL 673.
+- Fila 398 (GB-017): «Codo cobre S/S 3/4"»: stock 111 × precio 1300 = 144.300, pero el Excel dice TOTAL 546.
+- Fila 399 (GB-018): «Codo cobre SS - HE 3/4"»: stock 76 × precio 1800 = 136.800, pero el Excel dice TOTAL 758.
+- Fila 400 (GB-019): «Codo cobre SS - HI 3/4"»: stock 64 × precio 1800 = 115.200, pero el Excel dice TOTAL 758.
+- Fila 419 (GB-038): «Ducha estándar »: stock 3 × precio 3152 = 9.456, pero el Excel dice TOTAL 12.608.
+- Fila 420 (GB-039): «Ducha 3 funciones »: stock 3 × precio 15542 = 46.626, pero el Excel dice TOTAL 62.168.
+- Fila 422 (GB-041): «Resina epoxy »: stock 4 × precio 504 = 2.016, pero el Excel dice TOTAL 3.024.
+- Fila 429 (GB-048): «Estaño 50% con pasta Amarilla 1mt»: stock 21 × precio 2311 = 48.531, pero el Excel dice TOTAL 4.622.
+- Fila 430 (GB-049): «Pasta soldar caja metálica 50 grs»: stock 26 × precio 504 = 13.104, pero el Excel dice TOTAL 17.640.
+- Fila 442 (GB-058): «Aspersores metálico dorado »: stock 4 × precio 16803 = 67.212, pero el Excel dice TOTAL 1.100.818.
+- Fila 449 (GB-065): «Desagüe tina »: stock 33 × precio 2500 = 82.500, pero el Excel dice TOTAL 85.000.
+- Fila 450 (GB-066): «Rejillas pileta plástica 150 - 110 - 140mm»: stock 18 × precio 1597 = 28.746, pero el Excel dice TOTAL 41.522.
+- Fila 451 (GB-067): «Sello antifugas »: stock 40 × precio 2200 = 88.000, pero el Excel dice TOTAL 41.522.
+- Fila 452 (GB-068): «Manguito flexible WC excéntrico blanco 110"»: stock 4 × precio 3357 = 13.428, pero el Excel dice TOTAL 20.143.
+- Fila 454 (GB-070): «Kit instalación WC »: stock 3 × precio 4832 = 14.496, pero el Excel dice TOTAL 24.160.
+- Fila 458 (GB-074): «Capuchón reducción blanco 50 x 40»: stock 45 × precio 416 = 18.720, pero el Excel dice TOTAL 19.134.
+- Fila 459 (GB-075): «Capuchón reducción blanco 40 x 32»: stock 16 × precio 336 = 5.376, pero el Excel dice TOTAL 6.048.
+- Fila 479 (GB-094): «Válvula bola niquelado acero HI-HI 3/4"»: stock 26 × precio 2517 = 65.442, pero el Excel dice TOTAL 70.471.
+- Fila 481 (GB-096): «Válvula hidráulica compacta bola 1/2"»: stock 15 × precio 1676 = 25.140, pero el Excel dice TOTAL 31.853.
+- Fila 482 (GB-097): «Válvula hidráulica compacta bola 3/4"»: stock 9 × precio 893 = 8.037, pero el Excel dice TOTAL 8.930.
+- Fila 485 (GB-100): «Flapper cadena metálica est.agua »: stock 35 × precio 758 = 26.530, pero el Excel dice TOTAL 28.804.
+- Fila 493 (GB-108): «Conector a llave macho 1/2" - 3 1/4" »: stock 6 × precio 540 = 3.240, pero el Excel dice TOTAL 4.320.
+- Fila 497 (PS-001): «Tubo PVC 40"»: stock 55 × precio 2585 = 142.175, pero el Excel dice TOTAL 134.420.
+- Fila 500 (PS-004): «Tubo PVC 110"»: stock 9 × precio 6833 = 61.497, pero el Excel dice TOTAL 81.996.
+- Fila 502 (PS-006): «Tee PVC 50»: stock 17 × precio 819 = 13.923, pero el Excel dice TOTAL 16.387.
+- Fila 503 (PS-007): «Tee PVC 75»: stock 40 × precio 11975 = 479.000, pero el Excel dice TOTAL 68.256.
+- Fila 504 (PS-008): «Tee PVC 110 x 110»: stock 14 × precio 1524 = 21.336, pero el Excel dice TOTAL 48.768.
+- Fila 505 (PS-009): «Tee PVC registro con tapa 110 x 110»: stock 8 × precio 1471 = 11.768, pero el Excel dice TOTAL 10.294.
+- Fila 506 (PS-010): «Tee PVC reducción 50 a 40»: stock 65 × precio 758 = 49.270, pero el Excel dice TOTAL 54.576.
+- Fila 507 (PS-011): «Tee PVC reducción 75 a 40»: stock 67 × precio 1050 = 70.350, pero el Excel dice TOTAL 84.034.
+- Fila 509 (PS-013): «Tee PVC reducción 110 a 40»: stock 18 × precio 630 = 11.340, pero el Excel dice TOTAL 17.017.
+- Fila 510 (PS-014): «Tee PVC reducción 110 a 50»: stock 6 × precio 756 = 4.536, pero el Excel dice TOTAL 11.345.
+- Fila 512 (PS-016): «Vee PVC 40 x 40»: stock 30 × precio 630 = 18.900, pero el Excel dice TOTAL 29.622.
+- Fila 514 (PS-018): «Vee PVC 110 x 110»: stock 4 × precio 1695 = 6.780, pero el Excel dice TOTAL 32.205.
+- Fila 516 (PS-020): «Vee PVC reducción 110 a 50»: stock 24 × precio 1676 = 40.224, pero el Excel dice TOTAL 68.716.
+- Fila 517 (PS-021): «Vee PVC reducción 110 a 75»: stock 43 × precio 1560 = 67.080, pero el Excel dice TOTAL 21.840.
+- Fila 527 (PS-031): «Copla PVC 50»: stock 35 × precio 269 = 9.415, pero el Excel dice TOTAL 12.105.
+- Fila 528 (PS-032): «Copla PVC 75»: stock 35 × precio 1240 = 43.400, pero el Excel dice TOTAL 57.040.
+- Fila 529 (PS-033): «Copla PVC 110 x 110»: stock 66 × precio 833 = 54.978, pero el Excel dice TOTAL 39.151.
+- Fila 531 (PS-035): «Reducción PVC 75 a 50»: stock 20 × precio 631 = 12.620, pero el Excel dice TOTAL 22.068.
+- Fila 532 (PS-036): «Reducción PVC 50 a 40»: stock 46 × precio 399 = 18.354, pero el Excel dice TOTAL 30.723.
+- Fila 533 (PS-037): «Reducción PVC 110 a 50»: stock 29 × precio 1050 = 30.450, pero el Excel dice TOTAL 57.750.
+- Fila 534 (PS-038): «Tapa PVC 110»: stock 25 × precio 756 = 18.900, pero el Excel dice TOTAL 9.832.
+- Fila 535 (PS-039): «Tapa PVC 75»: stock 15 × precio 631 = 9.465, pero el Excel dice TOTAL 3.783.
+- Fila 537 (PS-041): «Tapa PVC 40»: stock 15 × precio 416 = 6.240, pero el Excel dice TOTAL 7.071.
+- Fila 538 (PS-042): «Abrazaderas tubo PVC 110»: stock 60 × precio 924 = 55.440, pero el Excel dice TOTAL 74.874.
+- Fila 539 (PS-043): «Abrazaderas tubo PVC 75»: stock 25 × precio 461 = 11.525, pero el Excel dice TOTAL 15.213.
+- Fila 541 (PS-045): «Abrazaderas tubo PVC 40»: stock 15 × precio 12 = 180, pero el Excel dice TOTAL 311.
+- Fila 546 (CB-002): «Tubo PVC café 75 x 3mts»: stock 12 × precio 4640 = 55.680, pero el Excel dice TOTAL 97.440.
+- Fila 549 (CB-005): «Curva PVC café »: stock 61 × precio 1677 = 102.297, pero el Excel dice TOTAL 45.266.
+- Fila 550 (CB-006): «Gancho canaleta PVC café »: stock 139 × precio 520 = 72.280, pero el Excel dice TOTAL 27.040.
+- Fila 551 (CB-007): «Bajada canaleta PVC café »: stock 29 × precio 3572 = 103.588, pero el Excel dice TOTAL 25.005.
+- Fila 552 (CB-008): «Esquinero canaleta PVC café »: stock 26 × precio 3572 = 92.872, pero el Excel dice TOTAL 96.444.
+- Fila 553 (CB-009): «Tapa canaleta PVC café »: stock 70 × precio 758 = 53.060, pero el Excel dice TOTAL 15.918.
+- Fila 561 (CB-015): «Esquinero canaleta PVC blanco »: stock 27 × precio 2519 = 68.013, pero el Excel dice TOTAL 65.494.
+- Fila 572 (PH-002): «Tubo PVC hidráulico 25"»: stock 47 × precio 1353 = 63.591, pero el Excel dice TOTAL 36.531.
+- Fila 574 (PH-004): «Tubo PVC hidráulico 40"»: stock 11 × precio 3571 = 39.281, pero el Excel dice TOTAL 103.571.
+- Fila 575 (PH-005): «Terminal HI PVC hidráulico 20"»: stock 140 × precio 76 = 10.640, pero el Excel dice TOTAL 12.986.
+- Fila 577 (PH-007): «Terminal HI PVC hidráulico 25"»: stock 150 × precio 126 = 18.900, pero el Excel dice TOTAL 27.846.
+- Fila 578 (PH-008): «Terminal HE PVC hidráulico 25"»: stock 14 × precio 126 = 1.764, pero el Excel dice TOTAL 2.394.
+- Fila 579 (PH-009): «Terminal HI PVC hidráulico 32"»: stock 15 × precio 120 = 1.800, pero el Excel dice TOTAL 2.640.
+- Fila 581 (PH-011): «Terminal HI PVC hidráulico 1"»: stock 15 × precio 160 = 2.400, pero el Excel dice TOTAL 4.800.
+- Fila 582 (PH-012): «Terminal HI PVC hidráulico 40" x 1 1/4"»: stock 15 × precio 378 = 5.670, pero el Excel dice TOTAL 9.077.
+- Fila 583 (PH-013): «Terminal HE PVC hidráulico 40" x 1 1/4"»: stock 30 × precio 244 = 7.320, pero el Excel dice TOTAL 15.341.
+- Fila 584 (PH-014): «Terminal HI PVC hidráulico 50" x 1 1/2"»: stock 20 × precio 798 = 15.960, pero el Excel dice TOTAL 32.731.
+- Fila 585 (PH-015): «Terminal HE PVC hidráulico 50" x 1 1/2"»: stock 20 × precio 630 = 12.600, pero el Excel dice TOTAL 17.016.
+- Fila 586 (PH-016): «Copla PVC hidráulico 20"»: stock 120 × precio 51 = 6.120, pero el Excel dice TOTAL 6.616.
+- Fila 588 (PH-018): «Copla PVC hidráulico 40" SS»: stock 60 × precio 244 = 14.640, pero el Excel dice TOTAL 19.008.
+- Fila 590 (PH-020): «Copla PVC hidráulico 50"»: stock 10 × precio 256 = 2.560, pero el Excel dice TOTAL 3.328.
+- Fila 594 (PH-024): «Tee PVC hidráulico 40"»: stock 3 × precio 630 = 1.890, pero el Excel dice TOTAL 3.782.
+- Fila 601 (PH-031): «Codo HI PVC hidráulico 32"»: stock 10 × precio 324 = 3.240, pero el Excel dice TOTAL 7.128.
+- Fila 602 (PH-032): «Codo PVC hidráulico 32" x 1" SS con rosca»: stock 8 × precio 273 = 2.184, pero el Excel dice TOTAL 5.462.
+- Fila 603 (PH-033): «Codo PVC hidráulico 3/4" SS con rosca»: stock 8 × precio 160 = 1.280, pero el Excel dice TOTAL 1.600.
+- Fila 604 (PH-034): «Codo PVC hidráulico 40"»: stock 25 × precio 210 = 5.250, pero el Excel dice TOTAL 6.933.
+- Fila 605 (PH-035): «Codo PVC hidráulico 50"»: stock 12 × precio 368 = 4.416, pero el Excel dice TOTAL 5.520.
+- Fila 606 (PH-036): «Curva PVC hidráulico 32" SS»: stock 25 × precio 147 = 3.675, pero el Excel dice TOTAL 7.941.
+- Fila 607 (PH-037): «Curva PVC hidráulico 32"»: stock 12 × precio 147 = 1.764, pero el Excel dice TOTAL 3.088.
+- Fila 608 (PH-038): «Curva PVC hidráulico 20"»: stock 78 × precio 109 = 8.502, pero el Excel dice TOTAL 10.355.
+- Fila 609 (PH-039): «Curva PVC hidráulico 25"»: stock 25 × precio 126 = 3.150, pero el Excel dice TOTAL 5.924.
+- Fila 610 (PH-040): «Tapa gorro PVC hidráulico HI - HE - SS»: stock 305 × precio 80 = 24.400, pero el Excel dice TOTAL 48.080.
+- Fila 621 (PH-051): «Niple HE / HE PVC hidráulico 1"»: stock 4 × precio 190 = 760, pero el Excel dice TOTAL 1.702.
+- Fila 622 (PH-052): «Niple HE / HE PVC hidráulico 3/4"»: stock 22 × precio 109 = 2.398, pero el Excel dice TOTAL 4.360.
+- Fila 623 (PH-053): «Niple HE / HE PVC hidráulico 1/2"»: stock 15 × precio 63 = 945, pero el Excel dice TOTAL 1.639.
+- Fila 625 (PH-055): «Válvula compacta gris llave azul PVC hidráulico 25" - 3/4"»: stock 8 × precio 798 = 6.384, pero el Excel dice TOTAL 12.773.
+- Fila 626 (PH-056): «Válvula compacta PVC hidráulico 40"»: stock 7 × precio 1471 = 10.297, pero el Excel dice TOTAL 25.000.
+- Fila 627 (PH-057): «Válvula compacta bola PVC cem 50"»: stock 15 × precio 1799 = 26.985, pero el Excel dice TOTAL 41.377.
+- Fila 629 (PH-059): «Abrazaderas PVC hidráulico 20 - 25"»: stock 215 × precio 529 = 113.735, pero el Excel dice TOTAL 207.738.
+- Fila 630 (PH-060): «Unión americana PVC hidráulico 20"»: stock 13 × precio 630 = 8.190, pero el Excel dice TOTAL 10.084.
+- Fila 631 (PH-061): «Unión americana PVC hidráulico 25"»: stock 12 × precio 798 = 9.576, pero el Excel dice TOTAL 11.975.
+- Fila 632 (PH-062): «Unión americana PVC hidráulico 32"»: stock 2 × precio 1471 = 2.942, pero el Excel dice TOTAL 4.412.
+- Fila 633 (PH-063): «Unión americana PVC hidráulico 40"»: stock 8 × precio 1471 = 11.768, pero el Excel dice TOTAL 14.710.
+- Fila 634 (PH-064): «Unión americana PVC hidráulico 50" x 1 1/2"»: stock 4 × precio 1933 = 7.732, pero el Excel dice TOTAL 13.529.
+- Fila 635 (PH-065): «Adaptador estanque PVC hidráulico 32" x 1"»: stock 4 × precio 1050 = 4.200, pero el Excel dice TOTAL 9.450.
+- Fila 643 (PP-004): «Terminal PPR HI 20"»: stock 80 × precio 609 = 48.720, pero el Excel dice TOTAL 63.336.
+- Fila 644 (PP-005): «Terminal PPR HE 20"»: stock 10 × precio 609 = 6.090, pero el Excel dice TOTAL 12.185.
+- Fila 645 (PP-006): «Terminal PPR HE 25 x 1/2"»: stock 180 × precio 630 = 113.400, pero el Excel dice TOTAL 121.590.
+- Fila 650 (PP-011): «Terminal PPR HE 32"»: stock 15 × precio 1050 = 15.750, pero el Excel dice TOTAL 18.900.
+- Fila 681 (PP-041): «Pasa tubo puente PPR 20"»: stock 6 × precio 231 = 1.386, pero el Excel dice TOTAL 1.848.
+- Fila 682 (PP-042): «Máquina termofusión PPR 20 - 63mm»: stock 2 × precio 30883 = 61.766, pero el Excel dice TOTAL 92.649.
+- Fila 685 (PR-001): «Manguera plansa 1/2" x 100 mtrs»: stock 1 × precio 16803 = 16.803, pero el Excel dice TOTAL 50.409.
+- Fila 686 (PR-002): «Manguera plansa 3/4" x 100 mtrs»: stock 2 × precio 35084 = 70.168, pero el Excel dice TOTAL 175.420.
+- Fila 687 (PR-003): «Manguera plansa 1.5" x 100 mtrs»: stock 3 × precio 71424 = 214.272, pero el Excel dice TOTAL 499.971.
+- Fila 689 (PR-005): «Terminal plansa HI 1/2 "»: stock 185 × precio 105 = 19.425, pero el Excel dice TOTAL 20.160.
+- Fila 690 (PR-006): «Terminal plansa HI 1 x 3/4»: stock 8 × precio 399 = 3.192, pero el Excel dice TOTAL 3.992.
+- Fila 691 (PR-007): «Terminal plansa HE 1/2 "»: stock 155 × precio 105 = 16.275, pero el Excel dice TOTAL 17.430.
+- Fila 692 (PR-008): «Terminal plansa HE 3/4"»: stock 98 × precio 126 = 12.348, pero el Excel dice TOTAL 12.852.
+- Fila 693 (PR-009): «Terminal plansa HI 3/4"»: stock 55 × precio 126 = 6.930, pero el Excel dice TOTAL 8.064.
+- Fila 694 (PR-010): «Terminal plansa HE 1"»: stock 135 × precio 399 = 53.865, pero el Excel dice TOTAL 59.076.
+- Fila 698 (PR-014): «Tee plansa 1/2"»: stock 350 × precio 105 = 36.750, pero el Excel dice TOTAL 42.105.
+- Fila 700 (PR-016): «Tee plansa 1"»: stock 38 × precio 399 = 15.162, pero el Excel dice TOTAL 15.960.
+- Fila 702 (PR-018): «Tee plansa 1" - 1/2"»: stock 10 × precio 416 = 4.160, pero el Excel dice TOTAL 6.240.
+- Fila 705 (PR-021): «Codo plansa 1/2"»: stock 95 × precio 105 = 9.975, pero el Excel dice TOTAL 10.605.
+- Fila 706 (PR-022): «Codo plansa 3/4"»: stock 110 × precio 210 = 23.100, pero el Excel dice TOTAL 24.150.
+- Fila 707 (PR-023): «Codo plansa 1"»: stock 32 × precio 399 = 12.768, pero el Excel dice TOTAL 15.966.
+- Fila 708 (PR-024): «Codo plansa 1 1/2"»: stock 9 × precio 882 = 7.938, pero el Excel dice TOTAL 7.059.
+- Fila 711 (PR-027): «Reducción plansa 3/4 - 1/2"»: stock 20 × precio 147 = 2.940, pero el Excel dice TOTAL 3.675.
+- Fila 714 (PR-030): «Unión doble plansa 1"»: stock 225 × precio 232 = 52.200, pero el Excel dice TOTAL 14.152.
+- Fila 715 (PR-031): «Unión doble plansa 1 - 1 /2"»: stock 32 × precio 723 = 23.136, pero el Excel dice TOTAL 26.028.
+- Fila 716 (PR-032): «Unión doble plansa 3/4" - 1/2"»: stock 45 × precio 147 = 6.615, pero el Excel dice TOTAL 8.379.
+- Fila 718 (PR-034): «Unión doble plansa 2" - 1 1/2"»: stock 7 × precio 1050 = 7.350, pero el Excel dice TOTAL 3.529.
+- Fila 719 (PR-035): «Unión doble plansa 1 1/4" - 1"»: stock 8 × precio 504 = 4.032, pero el Excel dice TOTAL 5.042.
+- Fila 720 (PR-036): «Llave plansa 1/2"»: stock 22 × precio 336 = 7.392, pero el Excel dice TOTAL 8.067.
+- Fila 724 (PR-040): «Sello tina blanco 3mts»: stock 25 × precio 3087 = 77.175, pero el Excel dice TOTAL 71.770.
+- Fila 725 (PR-041): «Moldura XPS 30 x 36 x 2mts F40»: stock 76 × precio 119744 = 9.100.544, pero el Excel dice TOTAL 119.744.
+- Fila 726 (PR-042): «Moldura XPS 35 x 35 x 2mts mm»: stock 106 × precio 851 = 90.206, pero el Excel dice TOTAL 119.197.
+- Fila 728 (PR-044): «Cinta riego 16mm x 350mts»: stock 2 × precio 4618 = 9.236, pero el Excel dice TOTAL 13.853.
+- Fila 825 (PI-078): «Laca madera galón Natural»: stock 4 × precio 16833 = 67.332, pero el Excel dice TOTAL 101.000.
+- Fila 826 (PI-079): «Laca madera litro Natural»: stock 11 × precio 5083 = 55.913, pero el Excel dice TOTAL 60.996.
+- Fila 829 (PI-082): «Aceite linaza Linolin »: stock 13 × precio 1905 = 24.765, pero el Excel dice TOTAL 26.670.
+- Fila 830 (PI-083): «Acrizinc galón Rojo colonial»: stock 4 × precio 21366 = 85.464, pero el Excel dice TOTAL 42.732.
+- Fila 834 (PI-087): «Carboníleo galón Negro»: stock 8 × precio 7833 = 62.664, pero el Excel dice TOTAL 23.500.
+- Fila 866 (HV-025): «Taladro atornillador inalam. 20v 2 bat + 1 carg. TDLI20012»: stock 1 × precio 39900 = 39.900, pero el Excel dice TOTAL 79.000.
+- Fila 872 (HV-031): «Sierra circular 7 14" - 1600w TS1161856»: stock 2 × precio 37395 = 74.790, pero el Excel dice TOTAL 37.395.
+- Fila 885 (HV-044): «Pistola pintar 400cc 1.5mm TAT10401»: stock 2 × precio 12350 = 24.700, pero el Excel dice TOTAL 37.050.
+- Fila 906 (HV-065): «Mazo forjado 1000 g THTSTH10006»: stock 2 × precio 5355 = 10.710, pero el Excel dice TOTAL 13.526.
+
