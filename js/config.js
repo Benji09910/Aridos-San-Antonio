@@ -9,6 +9,9 @@ window.CONFIG = {
   },
   iva: 0.19,                // los precios del catálogo incluyen IVA
   validezCotizacionDias: 7,
+  // «Poco stock» para productos sin mínimo propio (cada equipo lo puede cambiar en Inventario).
+  pocoStock: 5,
+  diasVentasInventario: 30, // ventas que se miran para sugerir cuánto pedir
 
   // Base de datos compartida. La clave "publishable" es pública por diseño:
   // lo que protege los datos es la clave de la empresa (contraseña de la

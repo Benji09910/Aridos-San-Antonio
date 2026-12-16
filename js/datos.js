@@ -205,6 +205,16 @@
         .sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
     },
 
+    // Cantidad vendida de cada producto desde una fecha (ventas no anuladas): Map codigo → cantidad.
+    async vendidoDesde(desdeISO) {
+      const filas = await todas(() => cliente().from("venta_items")
+        .select("codigo, cantidad, ventas!inner(fecha, anulada)")
+        .gte("ventas.fecha", desdeISO).eq("ventas.anulada", false).order("id"), "la carga de las ventas");
+      const suma = new Map();
+      for (const f of filas) suma.set(f.codigo, redondear((suma.get(f.codigo) || 0) + Number(f.cantidad)));
+      return suma;
+    },
+
     // Todo, para el respaldo en Excel.
     async exportar() {
       const [productos, ventas, items, cotizaciones] = await Promise.all([

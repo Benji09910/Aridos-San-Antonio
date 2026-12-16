@@ -25,6 +25,7 @@
     dlgVenta: $("#dlg-venta"),
     dlgHistorial: $("#dlg-historial"),
     dlgRegistro: $("#dlg-registro"),
+    dlgInventario: $("#dlg-inventario"),
     documento: $("#documento"),
     ventaCuerpo: $("#venta-cuerpo"),
     historialLista: $("#historial-lista"),
@@ -48,6 +49,10 @@
     ventaPendiente: null,
     filtroHistorial: "",
     mostrar: POR_PAGINA,        // cuántas tarjetas se pintan (botón «Mostrar más»)
+    umbral: leerUmbral(),       // «poco stock» para productos sin mínimo propio
+    vistaInventario: "reponer",
+    categoriaInventario: "",
+    vendido: null,              // Map codigo → cantidad vendida en los últimos días (Inventario)
   };
 
   // ---------- Formatos ----------
@@ -138,10 +143,20 @@
 
   // ---------- Stock y competencia ----------
 
+  // «Poco stock»: el mínimo propio del producto o, si no tiene, el general
+  // (CONFIG.pocoStock; cada equipo lo puede cambiar en Inventario).
+  // (Se llama al crear `estado`, antes de esta línea: por eso la clave va escrita aquí.)
+  function leerUmbral() {
+    const guardado = localStorage.getItem("inventario.umbral");
+    const n = guardado === null ? NaN : Number(guardado);
+    return Number.isFinite(n) && n >= 0 ? n : (CONFIG.pocoStock ?? 5);
+  }
+  const minimoDe = (p) => (p.stock_minimo > 0 ? p.stock_minimo : estado.umbral);
+
   function disponibilidad(p) {
     if (p.stock < 0) return { clase: "sin", texto: `Sin stock (faltan ${conUnidad(-p.stock, p.unidad)})` };
     if (p.stock === 0) return { clase: "sin", texto: "Sin stock" };
-    if (p.stock <= p.stock_minimo) return { clase: "poco", texto: `Quedan ${conUnidad(p.stock, p.unidad)}` };
+    if (p.stock <= minimoDe(p)) return { clase: "poco", texto: `Quedan ${conUnidad(p.stock, p.unidad)}` };
     return { clase: "ok", texto: `${conUnidad(p.stock, p.unidad)} disponibles` };
   }
 
@@ -1037,9 +1052,262 @@
     abrir(el.dlgRegistro);
   }
 
+  // ---------- Inventario: qué falta, qué queda poco y cuánto pedir ----------
+  //
+  // Estado de cada producto:
+  //   sin    → stock 0 o menos
+  //   poco   → stock ≤ mínimo (propio o el general)
+  //   pronto → todavía sobre el mínimo, pero en los últimos días se vendió más de lo que queda
+  // Sugerido a pedir = lo que falta para llegar al mayor entre 2 × mínimo y lo vendido en
+  // esos días (redondeado a la unidad, o a medio m³ en áridos).
+
+  const ESTADOS_INV = {
+    sin: { texto: "Sin stock", orden: 0 },
+    poco: { texto: "Poco stock", orden: 1 },
+    pronto: { texto: "Se acaba pronto", orden: 2 },
+    ok: { texto: "Con stock", orden: 3 },
+  };
+  const VISTAS_INV = [
+    { id: "reponer", texto: "Por reponer", incluye: ["sin", "poco", "pronto"] },
+    { id: "sin", texto: "Sin stock", incluye: ["sin"] },
+    { id: "poco", texto: "Poco stock", incluye: ["poco"] },
+    { id: "pronto", texto: "Se acaba pronto", incluye: ["pronto"] },
+    { id: "todo", texto: "Todo", incluye: ["sin", "poco", "pronto", "ok"] },
+  ];
+  const diasVentas = () => CONFIG.diasVentasInventario || 30;
+
+  function filaInventario(p) {
+    const vendido = estado.vendido?.get(p.codigo) || 0;
+    const minimo = minimoDe(p);
+    const est = p.stock <= 0 ? "sin" : p.stock <= minimo ? "poco" : vendido > p.stock ? "pronto" : "ok";
+    let pedir = 0;
+    if (est !== "ok") {
+      const falta = Math.max(2 * minimo, vendido) - Math.max(p.stock, 0);
+      const paso = pasoDe(p.unidad);
+      pedir = falta > 0 ? redondear(Math.ceil(falta / paso - 1e-9) * paso) : 0;
+    }
+    return { p, vendido, minimo, est, pedir, valor: Math.round(p.precio * Math.max(p.stock, 0)) };
+  }
+
+  function filasInventario() {
+    const cat = estado.categoriaInventario;
+    return estado.productos.filter((p) => !cat || p.categoria === cat).map(filaInventario);
+  }
+
+  const porUrgencia = (a, b) => ESTADOS_INV[a.est].orden - ESTADOS_INV[b.est].orden
+    || ordenNatural.compare(a.p.categoria, b.p.categoria) || ordenNatural.compare(descripcion(a.p), descripcion(b.p));
+  const porCategoria = (a, b) => ordenNatural.compare(a.p.categoria, b.p.categoria) || ordenNatural.compare(a.p.codigo, b.p.codigo);
+
+  async function cargarVendido() {
+    const desde = new Date(Date.now() - diasVentas() * 86400000).toISOString();
+    estado.vendido = await window.Datos.vendidoDesde(desde);
+  }
+
+  function pintarInventario() {
+    const filas = filasInventario();
+    const cuenta = { sin: 0, poco: 0, pronto: 0, ok: 0 };
+    for (const f of filas) cuenta[f.est]++;
+    const cuantos = (v) => v.incluye.reduce((s, e) => s + cuenta[e], 0);
+
+    $("#inv-vistas").innerHTML = VISTAS_INV.map((v) => `
+      <button type="button" class="inv-vista inv-vista--${v.id}" data-vista="${v.id}" aria-pressed="${v.id === estado.vistaInventario}">
+        <span class="inv-vista__num">${cuantos(v)}</span><span class="inv-vista__texto">${v.texto}</span>
+      </button>`).join("");
+
+    const vista = VISTAS_INV.find((v) => v.id === estado.vistaInventario) || VISTAS_INV[0];
+    const lista = filas.filter((f) => vista.incluye.includes(f.est)).sort(vista.id === "todo" ? porCategoria : porUrgencia);
+    const lst = $("#inv-lista");
+    if (!lista.length) {
+      lst.innerHTML = `<li style="display:block;border:0"><p class="carrito__vacio">${vista.id === "todo" ? "No hay productos." : "Nada por aquí: no hay productos en esta situación."}</p></li>`;
+    } else {
+      lst.innerHTML = lista.map((f) => {
+        const p = f.p;
+        const stock = p.stock <= 0
+          ? (p.stock < 0 ? `Faltan ${conUnidad(-p.stock, p.unidad)}` : "Sin stock")
+          : conUnidad(p.stock, p.unidad);
+        const meta = [p.codigo, p.categoria,
+          `mínimo ${cantidad(f.minimo)}${p.stock_minimo > 0 ? "" : " (general)"}`,
+          f.vendido ? `vendió ${conUnidad(f.vendido, p.unidad)} en ${diasVentas()} días` : ""].filter(Boolean).join(" · ");
+        return `
+          <li>
+            <button type="button" class="registro__abrir inv-fila" data-codigo="${escapar(p.codigo)}" aria-label="Ver ${escapar(descripcion(p))}">
+              <span class="registro__titulo">${escapar(descripcion(p))}</span>
+              <span class="stock stock--${f.est === "pronto" ? "poco" : f.est}">${escapar(stock)}</span>
+              <span class="registro__meta">${escapar(meta)}</span>
+              <span class="inv-fila__pedir">${f.pedir ? `Pedir ${escapar(conUnidad(f.pedir, p.unidad))}` : ""}</span>
+            </button>
+          </li>`;
+      }).join("");
+    }
+
+    const valor = filas.reduce((s, f) => s + f.valor, 0);
+    $("#inv-pie").textContent = `${filas.length} productos${estado.categoriaInventario ? ` en ${estado.categoriaInventario}` : ""} · valor en stock ${precio(valor)} (a precio de venta)`;
+    $("#inv-fecha").textContent = `Al ${fmtFechaHora.format(new Date())} · ventas de los últimos ${diasVentas()} días`;
+  }
+
+  function pintarCategoriasInventario() {
+    const cats = [...new Set(estado.productos.map((p) => p.categoria))].sort(ordenNatural.compare);
+    if (estado.categoriaInventario && !cats.includes(estado.categoriaInventario)) estado.categoriaInventario = "";
+    $("#inv-categoria").innerHTML = `<option value="">Todas las categorías</option>` +
+      cats.map((c) => `<option value="${escapar(c)}"${c === estado.categoriaInventario ? " selected" : ""}>${escapar(c)}</option>`).join("");
+  }
+
+  $("#abrir-inventario").addEventListener("click", async (e) => {
+    const boton = e.currentTarget;
+    if (boton.disabled) return;
+    boton.disabled = true;
+    try {
+      await cargarVendido();
+      $("#inv-umbral").value = cantidad(estado.umbral);
+      pintarCategoriasInventario();
+      pintarInventario();
+      abrir(el.dlgInventario);
+      $("#inv-lista").parentElement.scrollTop = 0;
+    } finally {
+      boton.disabled = false;
+    }
+  });
+
+  el.dlgInventario.addEventListener("click", (e) => {
+    const v = e.target.closest("[data-vista]");
+    if (v) {
+      estado.vistaInventario = v.dataset.vista;
+      pintarInventario();
+      $("#inv-lista").parentElement.scrollTop = 0;
+      return;
+    }
+    const f = e.target.closest(".inv-fila[data-codigo]");
+    if (f) abrirProducto(f.dataset.codigo);
+  });
+
+  $("#inv-categoria").addEventListener("change", (e) => {
+    estado.categoriaInventario = e.target.value;
+    pintarInventario();
+  });
+
+  $("#inv-umbral").addEventListener("change", (e) => {
+    const n = aNumero(e.target.value);
+    if (Number.isNaN(n) || n < 0) { e.target.value = cantidad(estado.umbral); return; }
+    estado.umbral = n;
+    localStorage.setItem("inventario.umbral", String(n));
+    e.target.value = cantidad(n);
+    pintarInventario();
+    pintarLista();
+  });
+
+  // Excel con formato para presentar: hoja «Para reponer» e «Inventario completo».
+  async function descargarInventario() {
+    await cargarExcel();
+    const ahora = new Date();
+    const filas = filasInventario();
+    const reponer = filas.filter((f) => f.est !== "ok").sort(porUrgencia);
+    const completo = [...filas].sort(porCategoria);
+    const cuenta = { sin: 0, poco: 0, pronto: 0 };
+    for (const f of reponer) cuenta[f.est]++;
+    const subtitulo = [
+      `Emitido el ${fmtFecha.format(ahora)} a las ${ahora.toLocaleTimeString("es-CL", { hour: "2-digit", minute: "2-digit" })}`,
+      estado.categoriaInventario ? `Categoría: ${estado.categoriaInventario}` : "Todas las categorías",
+    ].join(" · ");
+    const criterio = `Poco stock: mínimo del producto o, si no tiene, ${cantidad(estado.umbral)} o menos. ` +
+      `Sugerido a pedir: hasta llegar a 2 × mínimo o a lo vendido en los últimos ${diasVentas()} días (lo mayor).`;
+
+    const libro = XLSX.utils.book_new();
+    XLSX.utils.book_append_sheet(libro, hojaInventario("Productos para reponer", reponer, subtitulo,
+      `Sin stock: ${cuenta.sin} · Poco stock: ${cuenta.poco} · Se acaba pronto: ${cuenta.pronto}`, criterio), "Para reponer");
+    XLSX.utils.book_append_sheet(libro, hojaInventario("Inventario completo", completo, subtitulo,
+      `${completo.length} productos`, criterio), "Inventario completo");
+    const sufijo = estado.categoriaInventario ? ` ${estado.categoriaInventario}` : "";
+    XLSX.writeFile(libro, `Inventario Áridos San Antonio${sufijo} ${hoyISO()}.xlsx`.replace(/[\\/:*?"<>|]/g, "-"));
+  }
+
+  function hojaInventario(titulo, filas, subtitulo, resumen, criterio) {
+    const AZUL = "1F4AA8", AMARILLO = "F4A937", GRIS = "5A6681";
+    const cab = ["Código", "Producto", "Categoría", "Unidad", "Stock actual", "Mínimo", `Vendido ${diasVentas()} días`,
+      "Sugerido pedir", "Estado", "Precio venta", "Valor en stock"];
+    const n = cab.length;
+    const primera = 6;  // fila (base 0) donde empiezan los datos
+    const aoa = [
+      [CONFIG.empresa.nombre.toUpperCase()],
+      [titulo],
+      [subtitulo],
+      [resumen],
+      [criterio],
+      cab,
+      ...filas.map((f) => [f.p.codigo, descripcion(f.p), f.p.categoria, f.p.unidad, f.p.stock, f.minimo, f.vendido,
+        f.pedir || "", ESTADOS_INV[f.est].texto, f.p.precio, f.valor]),
+    ];
+    const total = filas.reduce((s, f) => s + f.valor, 0);
+    if (!filas.length) aoa.push(["No hay productos en esta lista."]);
+    else aoa.push([], ["", "", "", "", "", "", "", "", "", "Total", total]);
+
+    const ws = XLSX.utils.aoa_to_sheet(aoa);
+    const celda = (r, c) => ws[XLSX.utils.encode_cell({ r, c })] || (ws[XLSX.utils.encode_cell({ r, c })] = { t: "s", v: "" });
+    const borde = { style: "thin", color: { rgb: "DFE4EF" } };
+
+    ws["!merges"] = [0, 1, 2, 3, 4].map((r) => ({ s: { r, c: 0 }, e: { r, c: n - 1 } }));
+    ws["!cols"] = [10, 46, 24, 10, 12, 9, 13, 14, 16, 13, 15].map((wch) => ({ wch }));
+    ws["!rows"] = [{ hpt: 26 }, { hpt: 20 }, {}, {}, { hpt: 30 }, { hpt: 30 }];
+    if (filas.length) ws["!autofilter"] = { ref: XLSX.utils.encode_range({ s: { r: primera - 1, c: 0 }, e: { r: primera - 1 + filas.length, c: n - 1 } }) };
+
+    celda(0, 0).s = { font: { bold: true, sz: 16, color: { rgb: AZUL } } };
+    celda(1, 0).s = { font: { bold: true, sz: 13, color: { rgb: "111A2E" } } };
+    celda(2, 0).s = { font: { sz: 10, color: { rgb: GRIS } } };
+    celda(3, 0).s = { font: { bold: true, sz: 10, color: { rgb: "111A2E" } } };
+    celda(4, 0).s = { font: { italic: true, sz: 9, color: { rgb: GRIS } }, alignment: { wrapText: true, vertical: "top" } };
+    for (let c = 0; c < n; c++) {
+      celda(primera - 1, c).s = {
+        font: { bold: true, color: { rgb: "FFFFFF" } },
+        fill: { patternType: "solid", fgColor: { rgb: AZUL } },
+        alignment: { horizontal: c >= 4 && c !== 8 ? "right" : "left", vertical: "center", wrapText: true },
+        border: { bottom: { style: "medium", color: { rgb: AMARILLO } } },
+      };
+    }
+    const colorEstado = { sin: ["FBE9E7", "BF3028"], poco: ["FDEEE2", "B4500A"], pronto: ["FFF4D6", "8A6100"], ok: ["E8F5EC", "1A7F45"] };
+    filas.forEach((f, i) => {
+      const r = primera + i;
+      for (let c = 0; c < n; c++) {
+        const x = celda(r, c);
+        x.s = { border: { bottom: borde }, alignment: { vertical: "top", wrapText: c === 1 } };
+        if (c >= 4 && c <= 7 && typeof x.v === "number") x.z = Number.isInteger(x.v) ? "#,##0" : "#,##0.0#";
+        if (c === 9 || c === 10) x.z = '"$"#,##0';
+      }
+      const [fondo, tinta] = colorEstado[f.est];
+      celda(r, 8).s = { ...celda(r, 8).s, font: { bold: true, color: { rgb: tinta } }, fill: { patternType: "solid", fgColor: { rgb: fondo } } };
+      if (f.pedir) celda(r, 7).s = { ...celda(r, 7).s, font: { bold: true } };
+    });
+    if (filas.length) {
+      const r = primera + filas.length + 1;
+      celda(r, 9).s = { font: { bold: true }, alignment: { horizontal: "right" } };
+      celda(r, 10).z = '"$"#,##0';
+      celda(r, 10).s = { font: { bold: true, color: { rgb: AZUL } }, border: { top: { style: "medium", color: { rgb: AZUL } } } };
+    }
+    return ws;
+  }
+
+  $("#inv-excel").addEventListener("click", async (e) => {
+    const boton = e.currentTarget;
+    if (boton.disabled) return;
+    boton.disabled = true;
+    const texto = boton.textContent;
+    boton.textContent = "Preparando…";
+    try {
+      await descargarInventario();
+      mostrarToast("Inventario descargado en Excel");
+    } finally {
+      boton.disabled = false;
+      boton.textContent = texto;
+    }
+  });
+
   // ---------- Respaldo en Excel ----------
 
-  const SHEETJS = "https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js";
+  // SheetJS con estilos (fork xlsx-js-style): negritas, colores y bordes en el Excel.
+  const SHEETJS = "https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js";
+  let promesaExcel = null;
+  function cargarExcel() {
+    if (!promesaExcel) promesaExcel = cargarScript(SHEETJS).catch((err) => { promesaExcel = null; throw err; });
+    return promesaExcel;
+  }
   function cargarScript(src) {
     return new Promise((resolver, fallar) => {
       const s = document.createElement("script");
@@ -1057,7 +1325,7 @@
     const texto = boton.textContent;
     boton.textContent = "Preparando…";
     try {
-      if (!window.XLSX) await cargarScript(SHEETJS);
+      await cargarExcel();
       const d = await window.Datos.exportar();
       const fecha = (iso) => (iso ? new Date(iso) : "");
       const ventaPorNumero = new Map(d.ventas.map((v) => [v.numero, v]));
@@ -1171,6 +1439,7 @@
     if (!el.dlgCarrito.contains(document.activeElement)) pintarCarrito();
     if (estado.productos.map((p) => p.categoria).join("|") !== antes) pintarCategorias();
     if (el.dlgHistorial.open && !el.dlgRegistro.open) await pintarHistorial();
+    if (el.dlgInventario.open) { await cargarVendido(); pintarInventario(); }
   }
 
   // Errores no atrapados (sin conexión, sesión vencida…): se avisan en pantalla.
