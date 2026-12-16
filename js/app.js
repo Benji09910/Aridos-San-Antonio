@@ -1052,14 +1052,13 @@
     abrir(el.dlgRegistro);
   }
 
-  // ---------- Inventario: qué falta, qué queda poco y cuánto pedir ----------
+  // ---------- Inventario: qué falta y qué queda poco ----------
   //
   // Estado de cada producto:
   //   sin    → stock 0 o menos
   //   poco   → stock ≤ mínimo (propio o el general)
   //   pronto → todavía sobre el mínimo, pero en los últimos días se vendió más de lo que queda
-  // Sugerido a pedir = lo que falta para llegar al mayor entre 2 × mínimo y lo vendido en
-  // esos días (redondeado a la unidad, o a medio m³ en áridos).
+  // El valor en stock (precio × stock) va solo en el Excel, no en la pantalla.
 
   const ESTADOS_INV = {
     sin: { texto: "Sin stock", orden: 0 },
@@ -1080,13 +1079,7 @@
     const vendido = estado.vendido?.get(p.codigo) || 0;
     const minimo = minimoDe(p);
     const est = p.stock <= 0 ? "sin" : p.stock <= minimo ? "poco" : vendido > p.stock ? "pronto" : "ok";
-    let pedir = 0;
-    if (est !== "ok") {
-      const falta = Math.max(2 * minimo, vendido) - Math.max(p.stock, 0);
-      const paso = pasoDe(p.unidad);
-      pedir = falta > 0 ? redondear(Math.ceil(falta / paso - 1e-9) * paso) : 0;
-    }
-    return { p, vendido, minimo, est, pedir, valor: Math.round(p.precio * Math.max(p.stock, 0)) };
+    return { p, vendido, minimo, est, valor: Math.round(p.precio * Math.max(p.stock, 0)) };
   }
 
   function filasInventario() {
@@ -1134,14 +1127,12 @@
               <span class="registro__titulo">${escapar(descripcion(p))}</span>
               <span class="stock stock--${f.est === "pronto" ? "poco" : f.est}">${escapar(stock)}</span>
               <span class="registro__meta">${escapar(meta)}</span>
-              <span class="inv-fila__pedir">${f.pedir ? `Pedir ${escapar(conUnidad(f.pedir, p.unidad))}` : ""}</span>
             </button>
           </li>`;
       }).join("");
     }
 
-    const valor = filas.reduce((s, f) => s + f.valor, 0);
-    $("#inv-pie").textContent = `${filas.length} productos${estado.categoriaInventario ? ` en ${estado.categoriaInventario}` : ""} · valor en stock ${precio(valor)} (a precio de venta)`;
+    $("#inv-pie").textContent = `${filas.length} productos${estado.categoriaInventario ? ` en ${estado.categoriaInventario}` : ""}`;
     $("#inv-fecha").textContent = `Al ${fmtFechaHora.format(new Date())} · ventas de los últimos ${diasVentas()} días`;
   }
 
@@ -1209,7 +1200,7 @@
       estado.categoriaInventario ? `Categoría: ${estado.categoriaInventario}` : "Todas las categorías",
     ].join(" · ");
     const criterio = `Poco stock: mínimo del producto o, si no tiene, ${cantidad(estado.umbral)} o menos. ` +
-      `Sugerido a pedir: hasta llegar a 2 × mínimo o a lo vendido en los últimos ${diasVentas()} días (lo mayor).`;
+      `Se acaba pronto: en los últimos ${diasVentas()} días se vendió más de lo que queda. Valor en stock a precio de venta.`;
 
     const libro = XLSX.utils.book_new();
     XLSX.utils.book_append_sheet(libro, hojaInventario("Productos para reponer", reponer, subtitulo,
@@ -1222,8 +1213,10 @@
 
   function hojaInventario(titulo, filas, subtitulo, resumen, criterio) {
     const AZUL = "1F4AA8", AMARILLO = "F4A937", GRIS = "5A6681";
+    // Columnas: 0 código · 1 producto · 2 categoría · 3 unidad · 4–6 cantidades · 7 estado · 8–9 pesos
     const cab = ["Código", "Producto", "Categoría", "Unidad", "Stock actual", "Mínimo", `Vendido ${diasVentas()} días`,
-      "Sugerido pedir", "Estado", "Precio venta", "Valor en stock"];
+      "Estado", "Precio venta", "Valor en stock"];
+    const COL_ESTADO = 7;
     const n = cab.length;
     const primera = 6;  // fila (base 0) donde empiezan los datos
     const aoa = [
@@ -1234,18 +1227,18 @@
       [criterio],
       cab,
       ...filas.map((f) => [f.p.codigo, descripcion(f.p), f.p.categoria, f.p.unidad, f.p.stock, f.minimo, f.vendido,
-        f.pedir || "", ESTADOS_INV[f.est].texto, f.p.precio, f.valor]),
+        ESTADOS_INV[f.est].texto, f.p.precio, f.valor]),
     ];
     const total = filas.reduce((s, f) => s + f.valor, 0);
     if (!filas.length) aoa.push(["No hay productos en esta lista."]);
-    else aoa.push([], ["", "", "", "", "", "", "", "", "", "Total", total]);
+    else aoa.push([], ["", "", "", "", "", "", "", "", "Total", total]);
 
     const ws = XLSX.utils.aoa_to_sheet(aoa);
     const celda = (r, c) => ws[XLSX.utils.encode_cell({ r, c })] || (ws[XLSX.utils.encode_cell({ r, c })] = { t: "s", v: "" });
     const borde = { style: "thin", color: { rgb: "DFE4EF" } };
 
     ws["!merges"] = [0, 1, 2, 3, 4].map((r) => ({ s: { r, c: 0 }, e: { r, c: n - 1 } }));
-    ws["!cols"] = [10, 46, 24, 10, 12, 9, 13, 14, 16, 13, 15].map((wch) => ({ wch }));
+    ws["!cols"] = [10, 46, 24, 10, 12, 9, 13, 16, 13, 15].map((wch) => ({ wch }));
     ws["!rows"] = [{ hpt: 26 }, { hpt: 20 }, {}, {}, { hpt: 30 }, { hpt: 30 }];
     if (filas.length) ws["!autofilter"] = { ref: XLSX.utils.encode_range({ s: { r: primera - 1, c: 0 }, e: { r: primera - 1 + filas.length, c: n - 1 } }) };
 
@@ -1258,7 +1251,7 @@
       celda(primera - 1, c).s = {
         font: { bold: true, color: { rgb: "FFFFFF" } },
         fill: { patternType: "solid", fgColor: { rgb: AZUL } },
-        alignment: { horizontal: c >= 4 && c !== 8 ? "right" : "left", vertical: "center", wrapText: true },
+        alignment: { horizontal: c >= 4 && c !== COL_ESTADO ? "right" : "left", vertical: "center", wrapText: true },
         border: { bottom: { style: "medium", color: { rgb: AMARILLO } } },
       };
     }
@@ -1268,18 +1261,17 @@
       for (let c = 0; c < n; c++) {
         const x = celda(r, c);
         x.s = { border: { bottom: borde }, alignment: { vertical: "top", wrapText: c === 1 } };
-        if (c >= 4 && c <= 7 && typeof x.v === "number") x.z = Number.isInteger(x.v) ? "#,##0" : "#,##0.0#";
-        if (c === 9 || c === 10) x.z = '"$"#,##0';
+        if (c >= 4 && c <= 6 && typeof x.v === "number") x.z = Number.isInteger(x.v) ? "#,##0" : "#,##0.0#";
+        if (c === 8 || c === 9) x.z = '"$"#,##0';
       }
       const [fondo, tinta] = colorEstado[f.est];
-      celda(r, 8).s = { ...celda(r, 8).s, font: { bold: true, color: { rgb: tinta } }, fill: { patternType: "solid", fgColor: { rgb: fondo } } };
-      if (f.pedir) celda(r, 7).s = { ...celda(r, 7).s, font: { bold: true } };
+      celda(r, COL_ESTADO).s = { ...celda(r, COL_ESTADO).s, font: { bold: true, color: { rgb: tinta } }, fill: { patternType: "solid", fgColor: { rgb: fondo } } };
     });
     if (filas.length) {
       const r = primera + filas.length + 1;
-      celda(r, 9).s = { font: { bold: true }, alignment: { horizontal: "right" } };
-      celda(r, 10).z = '"$"#,##0';
-      celda(r, 10).s = { font: { bold: true, color: { rgb: AZUL } }, border: { top: { style: "medium", color: { rgb: AZUL } } } };
+      celda(r, 8).s = { font: { bold: true }, alignment: { horizontal: "right" } };
+      celda(r, 9).z = '"$"#,##0';
+      celda(r, 9).s = { font: { bold: true, color: { rgb: AZUL } }, border: { top: { style: "medium", color: { rgb: AZUL } } } };
     }
     return ws;
   }
